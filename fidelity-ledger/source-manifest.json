@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "id": "B18",
+      "title": "An Introduction to Information Retrieval — Christopher D. Manning, Prabhakar Raghavan and Hinrich Schütze",
+      "language": "English",
+      "raw_sha256": "df30b587b5f3a35a5fbce3a6c25afb3eeb91a67ede7d78df800cae5bc0376abf",
+      "lines": 31622,
+      "bytes": 1447152,
+      "reference_sha256": "1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf",
+      "tokens": 6614,
+      "original_sha256": "41515083e9c6f646ab276610d631e9ddd9eac23695f42725f198d783bae7f892",
+      "edition": "Cambridge online draft of 1 April 2009",
+      "written_language": "English",
+      "reference": "references/reference-manning-information-retrieval.md",
+      "original_format": "PDF",
+      "reading_id": "18"
+    },
+    {
+      "id": "B19",
+      "title": "The Discipline of Organizing — Robert J. Glushko, editor",
+      "language": "English",
+      "raw_sha256": "cab64ec5851ad408f1bda3c198685b401d2c84d49025476f1ce1b8d3ea9e0dab",
+      "lines": 36978,
+      "bytes": 2243574,
+      "reference_sha256": "4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098",
+      "tokens": 6966,
+      "original_sha256": "c05fa2359e1babd5b2d387a169e5188367dae552cd6d0254d19fc28dcce8034e",
+      "edition": "4th Professional ed., 2016 preface and 2020 publication notice",
+      "written_language": "English",
+      "reference": "references/reference-glushko-discipline-of-organizing.md",
+      "original_format": "PDF",
+      "reading_id": "19"
+    }
+  ],
+  "scope": "English study references. SHA-256 for supplied Markdown, original edition and reference. Historical source numbers retained. No books are distributed."
+}

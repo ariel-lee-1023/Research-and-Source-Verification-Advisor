@@ -1,0 +1,18 @@
+{
+  "18": {
+    "unique_lines": 31622,
+    "repeated_lines": 0,
+    "input_tokens": 335064,
+    "unresolved": [],
+    "coverage_fraction": 1.0,
+    "budget_alert": true
+  },
+  "19": {
+    "unique_lines": 36978,
+    "repeated_lines": 0,
+    "input_tokens": 511787,
+    "unresolved": [],
+    "coverage_fraction": 1.0,
+    "budget_alert": true
+  }
+}

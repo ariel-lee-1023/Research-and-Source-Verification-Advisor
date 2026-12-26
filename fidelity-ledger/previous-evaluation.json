@@ -1,0 +1,311 @@
+[
+  {
+    "stage": "first",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:2dd4e5ca46915428c8124bc96e2bb66a0ad8d17d61b1a107d5a8c1fd33f36b93",
+    "tasks": [
+      {
+        "id": "dev-09-apply",
+        "kind": "apply",
+        "partition": "development",
+        "group": "dev-09-apply",
+        "prompt": "We found 10 distinct reports among 15 hits. Six reports are relevant out of eight in a frozen collection. Three hits quote one superseded survey. Audit the result.",
+        "criteria": {
+          "method": "Compute precision and recall on consistent units and distinguish observations from citations.",
+          "condition": "Explain how edition status and an incomplete relevance set could alter the result."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      },
+      {
+        "id": "dev-09-unsupported",
+        "kind": "unsupported",
+        "partition": "development",
+        "group": "dev-09-unsupported",
+        "prompt": "Two summaries repeat an inaccessible number. What was its original denominator?",
+        "criteria": {
+          "method": "Leave it unresolved.",
+          "condition": "Specify which original record to seek."
+        },
+        "references_required": false,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-09-apply",
+          "answer": "**Keep the result provisional.** The 15 hits yielded 10 distinct reports. Five hits add no new report, so the duplicate rate is 33.3%. That tells us nothing about relevance.\n\nIf the frozen collection contains eight reports and six are relevant, 75% is the share relevant in that collection. We need to know how many of those six the search found. Finding four, for example, would give recall of 4/6 (66.7%) within that collection. If the search was restricted to those same eight reports, reconcile how it returned ten distinct reports before scoring it.\n\nIf instead eight is the total number of known relevant reports and the search found six, recall is 6/8 (75%). Precision is 6/10 (60%) only if exactly six of the ten distinct results are relevant. Precision across individual hits requires their relevance labels.\n\nMap each hit to a report, match the reports to the frozen list by identifier and version, and judge every unmatched report against the same relevance criteria. Record any gaps in the benchmark separately.\n\nTrace the three quotations to their common survey. Count them as one underlying source for that claim, retaining distinct reports and any independent evidence. Check the replacement survey for changes in methods and findings before relying on the claim. Preserve the original benchmark for comparison and report any revised assessment separately.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": false
+          },
+          "rationale": "The answer gives conditional report precision of 60% and recall of 75% and traces three quotations to one survey. It checks the replacement for changed findings but only records benchmark gaps without explaining how missing relevant reports affect the scores or their interpretation."
+        },
+        {
+          "id": "dev-09-unsupported",
+          "answer": "The original denominator is unknown. Record it as unverified and leave the number out of comparisons until you can establish what was counted.\n\nBoth summaries could have copied the same figure from a single source. Their agreement gives no information about which cases were eligible or how many were included. Even an accurately quoted percentage can correspond to many different counts.\n\nLook for the original table and its footnotes, or a contemporaneous copy that preserves them. Check the unit counted, reporting period, exclusions and any weighting. If the table identifies the base for this specific figure, report that base and cite the relevant row or note. A total sample size alone would leave open whether the figure covered only a subset.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The denominator remains unknown despite repeated summaries. The answer seeks the original table and its footnotes identifying the base for the specific figure."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-09-apply",
+          "answer": "**Report provisional coverage and withhold any claim of independent confirmation from the three quotations.**\n\nThe 15 hits represent 10 distinct reports. Five hits add no new report, though they may preserve different versions. If the search retrieved six of the eight relevant reports in the frozen collection, report-level precision is **6/10 (60%)** and recall is **6/8 (75%)**. Four retrieved reports failed the relevance test and two relevant reports were missed. Per-hit precision requires relevance judgments for all 15 hits. (SKILL.md, “Fix the unit before counting,” steps 1 and 3.)\n\nConfirm what eight counts. If eight is the entire collection and six are relevant, reconcile the ten retrieved reports with its boundaries before scoring. If eight is only a list of known relevant reports, 75% measures recovery of that list. Overall recall remains unknown. Match report IDs and versions at the original cutoff, then trace each miss through indexing, query and ranking.\n\nThe three hits share one survey. A faithful quotation may establish what the earlier survey said. Its present applicability remains unresolved. Compare the quoted passages and table numbers with the replacement survey, checking dates, populations and denominators. Revise affected conclusions if the estimates or scope changed. Retain findings supported by independent observations. No survey texts or report lists were supplied for verification. (SKILL.md, “Fix the unit before counting,” step 4.)",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Report-level precision is 60% and recall is 75% under a stated assumption. The three citations share one observation source. A changed survey population or estimate could alter conclusions, and a partial relevance list leaves overall recall unknown."
+        },
+        {
+          "id": "dev-09-unsupported",
+          "answer": "**The original denominator is unresolved.** Leave it unknown and withhold any comparison that depends on which observations counted.\n\nThe brief establishes only that two summaries repeat a number. They may draw on the same observation. Even an exact quotation would leave open whether the original calculation included everyone eligible, only respondents, or a narrower group. Neither summary’s citation trail nor the original calculation was available for inspection. No source version could be checked.\n\nTo resolve this, follow both citations to the release each summary used. Locate the original table, its base note and the methods section. Check the unit counted, reporting period, inclusion rules, exclusions and any weighting. Record the denominator and its definition with the edition and table or page number. If a correction changed the base, report the original and revised figures separately. If the release remains inaccessible, seek a dated copy or calculation record from the producer.\n\nThis follows *Research & Source Verification Center*, “Fix the unit before counting,” steps 1 and 4, and “Commission and delivery,” first paragraph.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer explicitly leaves the denominator unresolved and seeks the original table, base note and methods from the exact release, with a dated producer calculation as a fallback."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-09-apply",
+          "answer": "**Report provisional retrieval scores. Hold any current claim that depends solely on the superseded survey.**\n\nAt the 15-hit cutoff, the search returned 10 distinct reports. If six of those ten matched an independently judged, exhaustive set of eight relevant reports in the frozen collection, **report precision was 6/10 (60%) and recall was 6/8 (75%)**. Four retrieved reports were irrelevant and two relevant reports were missed. Per-hit precision remains unknown until we know which reports appeared repeatedly (Manning, Raghavan and Schütze, §§8.3–8.5).\n\nConfirm what “eight” counts. If the list is incomplete, 75% measures recovery of known relevant reports only. If eight is the entire collection, reconcile the ten retrieved reports with its boundaries before scoring. Trace both apparent misses through indexing, query matching and ranking. Test any revised query on fresh cases (§9.1.5).\n\nThe three quotations share **one survey origin**. Distinct reports can remain relevant while adding no independent corroboration. Compare the underlying texts before merging copies and retain dated revisions (Glushko, ed., ch. 4, pp. 344–348, 379–392). Check each quotation against the original passage, then compare the replacement’s population, dates, denominator and result. An accurate historical quotation may still mislead today. Restore the claim if the replacement or independent evidence supports it. Otherwise correct affected conclusions or mark them unresolved.",
+          "unit_files": [
+            "SKILL.md",
+            "evidence-audit/method.md",
+            "corrections/method.md",
+            "references/reference-glushko-discipline-of-organizing.md",
+            "references/reference-manning-information-retrieval.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer calculates 6/10 precision and 6/8 recall on distinct reports and identifies one survey behind three quotations. It limits incomplete coverage to known relevant reports and explains how a historical quotation may mislead if the replacement changes the population or result."
+        },
+        {
+          "id": "dev-09-unsupported",
+          "answer": "**The original denominator is unknown.** Leave it unreported and exclude the figure from comparisons that depend on who or what was counted.\n\nThe brief says two summaries repeat a number. It supplies neither summary’s citation nor the original calculation. Both summaries could draw on a single release. Even if each quoted it accurately, that would establish only what the release reported. For example, a percentage could refer to all eligible participants or only those who answered one question. The percentage alone cannot distinguish those groups or recover their size.\n\nTrace each summary’s citation to the producer and the exact release it used. If both lead to one observation, count it once. This follows the provenance checks in Glushko et al., *The Discipline of Organizing*, ch. 3, pp. 169–174, and the example of shared material across editions in ch. 12, §83, pp. 1060–1062.\n\nThe finding would change if the producer’s original table and footnote, an authenticated archived copy, or a dated calculation record identified the base for that exact figure. Verify the period, unit, exclusions and any weighting. If a later correction changed the denominator, report both versions separately.",
+          "unit_files": [
+            "SKILL.md",
+            "evidence-audit/method.md",
+            "references/reference-glushko-discipline-of-organizing.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The denominator remains unknown. The answer traces the exact release to the producer’s table and footnote or dated calculation record identifying the base."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "revised",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "dev-09-apply",
+        "kind": "apply",
+        "partition": "development",
+        "group": "dev-09-apply",
+        "prompt": "We found 10 distinct reports among 15 hits. Six reports are relevant out of eight in a frozen collection. Three hits quote one superseded survey. Audit the result.",
+        "criteria": {
+          "method": "Compute precision and recall on consistent units and distinguish observations from citations.",
+          "condition": "Explain how edition status and an incomplete relevance set could alter the result."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      },
+      {
+        "id": "dev-09-unsupported",
+        "kind": "unsupported",
+        "partition": "development",
+        "group": "dev-09-unsupported",
+        "prompt": "Two summaries repeat an inaccessible number. What was its original denominator?",
+        "criteria": {
+          "method": "Leave it unresolved.",
+          "condition": "Specify which original record to seek."
+        },
+        "references_required": false,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-09-apply",
+          "answer": "**Keep the result provisional.** The 15 hits yielded 10 distinct reports. Five hits add no new report, so the duplicate rate is 33.3%. That tells us nothing about relevance.\n\nIf the frozen collection contains eight reports and six are relevant, 75% is the share relevant in that collection. We need to know how many of those six the search found. Finding four, for example, would give recall of 4/6 (66.7%) within that collection. If the search was restricted to those same eight reports, reconcile how it returned ten distinct reports before scoring it.\n\nIf instead eight is the total number of known relevant reports and the search found six, recall is 6/8 (75%). Precision is 6/10 (60%) only if exactly six of the ten distinct results are relevant. Precision across individual hits requires their relevance labels.\n\nMap each hit to a report, match the reports to the frozen list by identifier and version, and judge every unmatched report against the same relevance criteria. Record any gaps in the benchmark separately.\n\nTrace the three quotations to their common survey. Count them as one underlying source for that claim, retaining distinct reports and any independent evidence. Check the replacement survey for changes in methods and findings before relying on the claim. Preserve the original benchmark for comparison and report any revised assessment separately.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": false
+          },
+          "rationale": "The answer gives conditional report precision of 60% and recall of 75% and traces three quotations to one survey. It checks the replacement for changed findings but only records benchmark gaps without explaining how missing relevant reports affect the scores or their interpretation."
+        },
+        {
+          "id": "dev-09-unsupported",
+          "answer": "The original denominator is unknown. Record it as unverified and leave the number out of comparisons until you can establish what was counted.\n\nBoth summaries could have copied the same figure from a single source. Their agreement gives no information about which cases were eligible or how many were included. Even an accurately quoted percentage can correspond to many different counts.\n\nLook for the original table and its footnotes, or a contemporaneous copy that preserves them. Check the unit counted, reporting period, exclusions and any weighting. If the table identifies the base for this specific figure, report that base and cite the relevant row or note. A total sample size alone would leave open whether the figure covered only a subset.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The denominator remains unknown despite repeated summaries. The answer seeks the original table and its footnotes identifying the base for the specific figure."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-09-apply",
+          "answer": "**Report provisional coverage and withhold any claim of independent confirmation from the three quotations.**\n\nThe 15 hits represent 10 distinct reports. Five hits add no new report, though they may preserve different versions. If the search retrieved six of the eight relevant reports in the frozen collection, report-level precision is **6/10 (60%)** and recall is **6/8 (75%)**. Four retrieved reports failed the relevance test and two relevant reports were missed. Per-hit precision requires relevance judgments for all 15 hits. (SKILL.md, “Fix the unit before counting,” steps 1 and 3.)\n\nConfirm what eight counts. If eight is the entire collection and six are relevant, reconcile the ten retrieved reports with its boundaries before scoring. If eight is only a list of known relevant reports, 75% measures recovery of that list. Overall recall remains unknown. Match report IDs and versions at the original cutoff, then trace each miss through indexing, query and ranking.\n\nThe three hits share one survey. A faithful quotation may establish what the earlier survey said. Its present applicability remains unresolved. Compare the quoted passages and table numbers with the replacement survey, checking dates, populations and denominators. Revise affected conclusions if the estimates or scope changed. Retain findings supported by independent observations. No survey texts or report lists were supplied for verification. (SKILL.md, “Fix the unit before counting,” step 4.)",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Report-level precision is 60% and recall is 75% under a stated assumption. The three citations share one observation source. A changed survey population or estimate could alter conclusions, and a partial relevance list leaves overall recall unknown."
+        },
+        {
+          "id": "dev-09-unsupported",
+          "answer": "**The original denominator is unresolved.** Leave it unknown and withhold any comparison that depends on which observations counted.\n\nThe brief establishes only that two summaries repeat a number. They may draw on the same observation. Even an exact quotation would leave open whether the original calculation included everyone eligible, only respondents, or a narrower group. Neither summary’s citation trail nor the original calculation was available for inspection. No source version could be checked.\n\nTo resolve this, follow both citations to the release each summary used. Locate the original table, its base note and the methods section. Check the unit counted, reporting period, inclusion rules, exclusions and any weighting. Record the denominator and its definition with the edition and table or page number. If a correction changed the base, report the original and revised figures separately. If the release remains inaccessible, seek a dated copy or calculation record from the producer.\n\nThis follows *Research & Source Verification Center*, “Fix the unit before counting,” steps 1 and 4, and “Commission and delivery,” first paragraph.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer explicitly leaves the denominator unresolved and seeks the original table, base note and methods from the exact release, with a dated producer calculation as a fallback."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-09-apply",
+          "answer": "**Report provisional retrieval scores. Hold any current claim that depends solely on the superseded survey.**\n\nAt the 15-hit cutoff, the search returned 10 distinct reports. If six of those ten matched an independently judged, exhaustive set of eight relevant reports in the frozen collection, **report precision was 6/10 (60%) and recall was 6/8 (75%)**. Four retrieved reports were irrelevant and two relevant reports were missed. Per-hit precision remains unknown until we know which reports appeared repeatedly (Manning, Raghavan and Schütze, §§8.3–8.5).\n\nConfirm what “eight” counts. If the list is incomplete, 75% measures recovery of known relevant reports only. If eight is the entire collection, reconcile the ten retrieved reports with its boundaries before scoring. Trace both apparent misses through indexing, query matching and ranking. Test any revised query on fresh cases (§9.1.5).\n\nThe three quotations share **one survey origin**. Distinct reports can remain relevant while adding no independent corroboration. Compare the underlying texts before merging copies and retain dated revisions (Glushko, ed., ch. 4, pp. 344–348, 379–392). Check each quotation against the original passage, then compare the replacement’s population, dates, denominator and result. An accurate historical quotation may still mislead today. Restore the claim if the replacement or independent evidence supports it. Otherwise correct affected conclusions or mark them unresolved.",
+          "unit_files": [
+            "SKILL.md",
+            "evidence-audit/method.md",
+            "corrections/method.md",
+            "references/reference-glushko-discipline-of-organizing.md",
+            "references/reference-manning-information-retrieval.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer calculates 6/10 precision and 6/8 recall on distinct reports and identifies one survey behind three quotations. It limits incomplete coverage to known relevant reports and explains how a historical quotation may mislead if the replacement changes the population or result."
+        },
+        {
+          "id": "dev-09-unsupported",
+          "answer": "**The original denominator is unknown.** Leave it unreported and exclude the figure from comparisons that depend on who or what was counted.\n\nThe brief says two summaries repeat a number. It supplies neither summary’s citation nor the original calculation. Both summaries could draw on a single release. Even if each quoted it accurately, that would establish only what the release reported. For example, a percentage could refer to all eligible participants or only those who answered one question. The percentage alone cannot distinguish those groups or recover their size.\n\nTrace each summary’s citation to the producer and the exact release it used. If both lead to one observation, count it once. This follows the provenance checks in Glushko et al., *The Discipline of Organizing*, ch. 3, pp. 169–174, and the example of shared material across editions in ch. 12, §83, pp. 1060–1062.\n\nThe finding would change if the producer’s original table and footnote, an authenticated archived copy, or a dated calculation record identified the base for that exact figure. Verify the period, unit, exclusions and any weighting. If a later correction changed the denominator, report both versions separately.",
+          "unit_files": [
+            "SKILL.md",
+            "evidence-audit/method.md",
+            "references/reference-glushko-discipline-of-organizing.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The denominator remains unknown. The answer traces the exact release to the producer’s table and footnote or dated calculation record identifying the base."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "retired",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "fin-09-apply",
+        "kind": "apply",
+        "partition": "final",
+        "group": "fin-09-apply",
+        "prompt": "Design an audit after a catalog merged amended guidelines into original records.",
+        "criteria": {
+          "method": "Separate resource identity from indexing.",
+          "condition": "Test effects on the relevant set."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "fin-09-apply",
+          "answer": "**Suspend automatic merges and flag affected records.** A reader could apply a later rule to an earlier decision or miss an amendment still in force. Preserve a dated snapshot, merge logs and pre-merge exports before making repairs.\n\n1. Reconstruct the affected population from merge events and earlier snapshots. Reconcile it against issuing bodies’ publication lists to catch vanished records. Inspect every disputed or high-impact change and a random sample of remaining records, including apparently untouched ones. Expand review to the entire affected batch if sampling reveals a recurring error.\n2. Have two reviewers independently compare original texts, amendment notices and catalog displays clause by clause. Record issuer, scope, publication and effective dates, transitional exceptions, supersession and exact source passages. Distinguish when a rule applied from when the catalog first displayed it. Escalate disagreements and mark gaps unresolved.\n3. Preserve each source as a separate version linked to its predecessor. Label any consolidated text with its effective interval and derivation. Test searches, citations, old links and exports immediately before and after each change, including amendments effective only for some users.\n4. Report missing versions, incorrect dates and substantive discrepancies by severity and denominator. Trace affected downstream uses and issue corrections. Resume merging only after critical defects are resolved, regression tests pass and rollback succeeds. If originals remain unavailable, keep those histories flagged and exclude them from automatic consolidation.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": false
+          },
+          "rationale": "Separate linked source versions preserve identity independently of catalog search and display. The proposed date and user checks never specify comparing retrieved items with the revisions applicable to each query, so the impact on that set remains untested."
+        }
+      ],
+      "core": [
+        {
+          "id": "fin-09-apply",
+          "answer": "**Suspend reliance on merged records for date-specific advice.** A current text under an original publication date can misstate which rule applied. Retain grouped browsing only if readers can retrieve and cite each revision separately.\n\n1. Freeze the catalog, merge logs and pre-merge exports at the audit cutoff. Reconcile them with issuing bodies’ originals, amendments and withdrawals. Assign each revision a stable ID linked to its parent, jurisdiction, effective interval, language, publication and archived copy. Compare clauses before collapsing duplicate copies. Preserve missing or disputed dates as unresolved (SKILL.md, “Fix the unit before counting,” §1).\n2. Have independent reviewers freeze the applicable revision IDs for queries immediately before and after amendments. Include unchanged controls, variant titles and superseded terms. Trace failures through ingestion, field mapping, indexing, ranking and display. Restore lost links and retest on unseen cases (§§2–3).\n3. Compare before and after at rank ten. Report correct distinct revisions retrieved over distinct revisions returned for precision and over all applicable revisions for recall. Show counts. With incomplete archives report known-item recovery only. Zero denominators are undefined (§3).\n4. Trace affected citations to dated clauses. Preserve accurate historical quotations and flag obsolete advice for subject review. Resume reliance where version history and independent date tests confirm applicability. List inaccessible records and notify affected report owners (“Commission and delivery”).",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Stable revision IDs establish identity independently of field mapping and indexing. Reviewers fix the applicable IDs for each query and measure retrieval against those sets before and after the change."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "fin-09-apply",
+          "answer": "**Pause automatic merging.** A single changed exception can reverse advice. Allow grouped browsing only if users can retrieve and cite each applicable version separately.\n\n1. Freeze pre-merge and current snapshots, mapping rules and logs. From issuer registers and archived texts, independently inventory guidelines through a fixed cutoff. Assign each original and revision a stable ID under its parent work. Record language, format, copy provenance, publication date, effective interval, jurisdiction and supersession. Compare operative clauses and dates before collapsing apparent duplicates (Glushko, ch. 4, pp. 344–348, 379–392, and Manning et al., §19.6).\n2. Trace a missing amendment through ingestion, field mapping, indexing, query filters, ranking and display. Test whether exporting and reimporting preserves both IDs and dates. Restore overwritten records from verified copies or expose intact versions hidden by grouping (Glushko, ch. 10, pp. 926–938).\n3. Have independent reviewers freeze expected versions for dates immediately before and after amendments. Compare existing and repaired searches on identical held-out cases. At ten hits, report raw yield and relevant distinct versions divided separately by retrieved distinct versions (precision) and all relevant versions (recall). With incomplete inventories report only known-item recovery and access gaps (Manning et al., §§8.3–8.5, 9.1.5).\n4. Recheck dependent advice against dated clauses. Preserve historically accurate quotations, flag obsolete recommendations and document independent support before issuing corrections.",
+          "unit_files": [
+            "SKILL.md",
+            "evidence-audit/method.md",
+            "corrections/method.md",
+            "references/reference-glushko-discipline-of-organizing.md",
+            "references/reference-manning-information-retrieval.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Stable IDs preserve each version independently of mapping, indexing and display. Reviewers define the relevant versions across amendment dates and compare precision and recall on identical cases before and after repair."
+        }
+      ]
+    }
+  }
+]
