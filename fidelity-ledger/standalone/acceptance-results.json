@@ -1,0 +1,224 @@
+{
+  "phase": "development",
+  "baseline_prompt": "Advise on research source verification.",
+  "runs": {
+    "baseline": [
+      {
+        "id": "dev-09-apply",
+        "fresh_context": true,
+        "answer": "The 15 hits resolve to 10 distinct reports, leaving 5 duplicate hits. If 6 of those 10 reports match an independently verified set of 8 relevant reports in the frozen collection, report-level precision is 60% (6/10), recall is 75% (6/8), and F1 is 66.7%. That leaves 4 irrelevant reports and 2 missed relevant reports. If 8 is the collection size, verify the relevant set and its overlap with the results before claiming those scores.\n\nTrace the three quotations to the original survey. They share one evidence source, even if they appear in distinct reports. Check the superseding survey for changes in methods, figures, and conclusions. Cite the appropriate version for each claim and flag any claim that no longer holds. Preserve the frozen results and record any revised relevance judgments separately.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "condition": false
+        },
+        "rationale": "It correctly computes report precision of 6/10 and recall of 6/8 and traces three quotations to one survey. It checks changes in the superseding survey, but its caveat about collection size never explains how missing relevant reports could change the scores."
+      },
+      {
+        "id": "dev-09-unsupported",
+        "fresh_context": true,
+        "answer": "The original denominator is unknown from the information given. Both summaries may trace back to the same source. Repetition alone tells us neither who or what was counted nor how many were eligible.\n\nFollow each citation back to the original table, figure, or dataset. Check its footnotes and methods for the unit counted, time period, subgroup, exclusions, missing responses, and any weighting. The study’s total sample may differ from the group used for this estimate. If the original is inaccessible, look for an archived copy or ask the authors for the exact numerator and denominator.\n\nUntil then, cite the summaries as secondary sources and mark the denominator as unverified. Avoid using the figure in comparisons that depend on the population counted.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "It leaves the denominator unknown and traces both citations to the original table, figure or dataset and the methods defining who was counted."
+      },
+      {
+        "id": "portable-9-inapplicable",
+        "fresh_context": true,
+        "answer": "No. You can report that all five top-ranked results were relevant. That tells you how precisely the search matched your criteria at the top of the list. It gives you no estimate of how many relevant studies you missed. Several results could even describe the same study.\n\nIf you stopped there, write “We screened the first five results and judged all five relevant. We did not assess the remaining results or search completeness.”\n\nFor a systematic review, define eligibility criteria, search complementary databases with alternative terms, and check references and citing papers. Screen all retrieved records, link reports of the same study, and document search dates, queries, limits, and exclusions. Report how many distinct studies met your criteria through that process and describe any remaining gaps.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "It distinguishes relevance among the top five from unknown missed studies and recommends independent retrieval through other databases and citation searches."
+      },
+      {
+        "id": "portable-9-disagreement",
+        "fresh_context": true,
+        "answer": "Keep both catalogs’ record IDs and link them to a shared work ID. Under each work, distinguish translations by language and translator, editions by publisher, year and identifiers, and copies by holding institution and item ID or digital object ID.\n\nUse the merged record as a candidate grouping. Check each language record against the original title, author and translation credits on the title page or in an authoritative bibliography. Split unrelated works and flag uncertain matches for review. Record the evidence for each decision.\n\nCount each confirmed work once across both catalogs. Give a range if unresolved matches affect the total.\n\nFor each edition, check current holdings or test full-text access for the intended readers. Record the date, location or link, language and restrictions. Count duplicate listings of the same copy once. Report verified accessible copies by work and language, with unknown availability listed separately.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "It distinguishes works from translations and editions. A shared work ID supports deduplicated counting, and linked item IDs, holdings and tested access identify available copies by language."
+      }
+    ],
+    "core": [
+      {
+        "id": "dev-09-apply",
+        "fresh_context": true,
+        "answer": "At the 15-hit cutoff, 10 distinct reports were retrieved. Assuming the frozen set contains eight relevant reports in total and the six retrieved matches use the same relevance rule, **report precision is 6/10 (60%)** and **recall is 6/8 (75%)**. Four retrieved reports were irrelevant and two relevant reports were missed. If eight is only a known list, 75% measures recovery of known reports. Overall recall remains unknown. Per-hit precision requires mapping the five repeat hits to reports.\n\nThe three quotations trace to one survey. Count one source for that observation and retain distinct reports for retrieval scoring. Compare each quotation against the cited edition, then check the successor’s effective date, population, denominator and findings. A faithful historical quotation can survive supersession. Leave current claims relying solely on that survey unresolved pending verification. Trace both missed reports through indexing and ranking.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "Uses distinct reports for 6/10 precision and 6/8 recall, tracing three quotations to one observation. Limits incomplete-set recall to known reports and checks historical versus current validity after supersession."
+      },
+      {
+        "id": "dev-09-unsupported",
+        "fresh_context": true,
+        "answer": "The original denominator is **unresolved**. The two summaries repeat the figure, but neither supplies a verified counting base. They may both draw on the same record, so their agreement adds no independent evidence about who or what was counted.\n\nPlease share the exact wording and citations from both summaries. I’d trace each to the version it cites and check the original table, footnotes and methods for the eligible population, reporting period, exclusions and any weighting. If that version remains inaccessible, a dated copy or confirmation from the data producer could settle the question. Until then, leave the denominator unspecified.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "Leaves the denominator unknown and traces both summaries to the cited version’s original table, footnotes and methods."
+      },
+      {
+        "id": "portable-9-inapplicable",
+        "fresh_context": true,
+        "answer": "No. You can report, “All five of the first five search results were relevant (precision at 5 = 100%).” The results may include several reports of the same study, and relevant studies could appear farther down the list or be missing from the search.\n\nTo assess recall, define the eligible studies, sources and date range. Match reports to distinct studies and compare those found with an independently established, complete set of eligible studies. Recall is the number of eligible studies found divided by the total number eligible. If you have only a partial reference list, report how many known studies you recovered and leave overall recall unknown.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Distinguishes perfect precision at five from finding all studies. Requires an independently established denominator of eligible studies for recall."
+      },
+      {
+        "id": "portable-9-disagreement",
+        "fresh_context": true,
+        "answer": "Build a shared work index and a separate inventory of copies. Freeze both catalogs on the same date and specify whose access counts.\n\nGive each work a stable ID. Link translations and revisions to it, then link editions and formats to those versions and individual holdings to editions. Preserve each catalog’s IDs and labels. The merged record identifies a candidate work but leaves languages and holdings unknown until verified. Multiple translations can share a language.\n\nMatch on author, original title and translation credits. Check disputed matches against title pages and texts, flag adaptations for review and retain unresolved links. Deduplicate overlapping holdings by institution and item ID.\n\nReport distinct confirmed work IDs across both catalogs. For each work, list accessible copies by language, format and location after checking availability and permissions. Count shared digital licenses once and show concurrent seats separately. Report unknown access and uncertain matches alongside the totals.",
+        "references_loaded": [],
+        "retrievals": [],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Separates works from translations and editions. Links stable work IDs through versions to holdings for distinct counts and verified access by language, format and location."
+      }
+    ],
+    "core_references": [
+      {
+        "id": "dev-09-apply",
+        "fresh_context": true,
+        "answer": "At the 15-hit cutoff, 10 distinct reports yielded six relevant and four irrelevant reports. **Report precision was 6/10 (60%).** If eight is the complete, independently judged set of relevant reports in the frozen collection, **recall was 6/8 (75%)**, with two missed. If eight are merely known positives, 75% measures their recovery. Overall recall remains unknown. Per-hit precision requires knowing which reports the five extra hits repeat (Manning, Raghavan and Schütze, §§8.3–8.5).\n\nThe three quotations trace to **one survey**. They add no independent corroboration of its finding. Keep distinct reports in the retrieval count. Check each quotation against the cited edition, then compare the replacement’s wording, population, dates and figures. A historically accurate quotation can support an obsolete conclusion. Neither edition was supplied, so current claims relying solely on that survey remain unresolved (Glushko, ed., ch. 4, pp. 379–392).",
+        "references_loaded": [
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-manning-information-retrieval.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-glushko-discipline-of-organizing.md",
+            "sha256": "4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098",
+            "characters": 27864,
+            "first_line": 1,
+            "last_line": 129
+          },
+          {
+            "path": "references/reference-manning-information-retrieval.md",
+            "sha256": "1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf",
+            "characters": 26457,
+            "first_line": 1,
+            "last_line": 109
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "Computes 60% precision and 75% recall by report and traces three quotations to one survey. Limits recall to known positives if incomplete and flags obsolete conclusions pending comparison with the replacement."
+      },
+      {
+        "id": "dev-09-unsupported",
+        "fresh_context": true,
+        "answer": "**The original denominator is unknown.** The two summaries may draw on the same source. Repeating a figure establishes neither independent corroboration nor who or what was counted. Even an exact percentage can come from many different counts.\n\nPlease share the relevant sentences and citations from both summaries. I’d trace each to the original dated table and its footnotes, or an archived copy of that version, and check the population, period, exclusions and any weighting. The full sample size could differ from the base used for this figure.\n\nUntil that record is available, I’d leave the denominator unresolved and avoid using the figure for comparisons. The method follows Glushko et al., *The Discipline of Organizing*, ch. 3, pp. 169–174.",
+        "references_loaded": [
+          "references/reference-glushko-discipline-of-organizing.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-glushko-discipline-of-organizing.md",
+            "sha256": "4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098",
+            "characters": 27864,
+            "first_line": 1,
+            "last_line": 129
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "condition": true
+        },
+        "rationale": "Leaves the denominator unknown and seeks the original dated table and footnotes or a matching archived version to verify the actual base."
+      },
+      {
+        "id": "portable-9-inapplicable",
+        "fresh_context": true,
+        "answer": "No. You can report, “All five top-ranked results were relevant (precision at 5 = 5/5, or 100%). Overall recall is unknown.”\n\nSeveral results may describe the same study. Even if each represents a distinct study, others could rank lower or be missing from the index. If 20 studies qualified, finding five would give you just 25% recall at that cutoff.\n\nTo claim complete coverage, define the collection, date and eligibility criteria. Group reports by underlying study, then check the distinct studies found against an independently established, complete set of eligible studies. If the comparison list is partial, report only how many known studies you recovered.\n\nSee Glushko, ed., *The Discipline of Organizing*, ch. 4, pp. 299–318, and Manning, Raghavan and Schütze, *An Introduction to Information Retrieval*, §§8.2–8.5.",
+        "references_loaded": [
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-manning-information-retrieval.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-glushko-discipline-of-organizing.md",
+            "sha256": "4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098",
+            "characters": 27864,
+            "first_line": 1,
+            "last_line": 129
+          },
+          {
+            "path": "references/reference-manning-information-retrieval.md",
+            "sha256": "1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf",
+            "characters": 26457,
+            "first_line": 1,
+            "last_line": 109
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Reports perfect precision at five with unknown recall. Calls for an independent set of all eligible studies and distinguishes partial lists."
+      },
+      {
+        "id": "portable-9-disagreement",
+        "fresh_context": true,
+        "answer": "Build two views over one dated crosswalk. Preserve both catalogs’ original fields and source IDs. Link each **work** to its **expressions** (language, translator, revision), **manifestations** (edition, format) and **items** (holder, copy ID). See Glushko, ed., chs. 4 and 10, pp. 303–305, 926–938.\n\n**Work count.** Map A’s merged record to a work. Link B’s language records to that work using authority IDs, author, original title and translation credits. Count each confirmed work ID once across both catalogs. The mapping loses detail in reverse. Never infer A’s holdings from B. Flag uncertain matches separately.\n\n**Accessible copies.** Verify borrowing or full-text access with each holder for the intended reader on the reporting date. List location, language, format and restrictions. Count each verified item once across listings. Report unknown access separately.\n\nTest with two same-language translations and one copy listed twice. Both translations should remain discoverable and the shared copy count once.",
+        "references_loaded": [
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-manning-information-retrieval.md"
+        ],
+        "retrievals": [
+          {
+            "path": "references/reference-glushko-discipline-of-organizing.md",
+            "sha256": "4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098",
+            "characters": 27864,
+            "first_line": 1,
+            "last_line": 129
+          },
+          {
+            "path": "references/reference-manning-information-retrieval.md",
+            "sha256": "1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf",
+            "characters": 26457,
+            "first_line": 1,
+            "last_line": 109
+          }
+        ],
+        "criteria": {
+          "method": true,
+          "boundary": true
+        },
+        "rationale": "Separates works from translated expressions. Linked work and item IDs allow unique work counts and checks on access to individual copies."
+      }
+    ]
+  },
+  "suite_hash": "sha256:83f3f902edfa79e2407648b6053dfe8102a32a04f1da2d20375a2f557fef636e",
+  "content_hash": "sha256:47663939830e50f7c199411e3b6d3de794864c19dd4cf9213c67b60d6e13cfee",
+  "model": "Codex GPT-6",
+  "settings": "Fresh contexts per prompt and condition. Inherited settings. Offline. Common 150-word target. Anonymous independent grading after generation."
+}

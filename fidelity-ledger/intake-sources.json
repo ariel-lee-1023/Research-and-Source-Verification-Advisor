@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": "bowker-star-sorting-things-out",
+      "title": "Sorting Things Out: Classification and Its Consequences",
+      "edition": "Geoffrey C. Bowker and Susan Leigh Star. The MIT Press, first paperback edition 2000, ©1999.",
+      "reference": "references/reference-bowker-star-sorting-things-out.md",
+      "raw_sha256": "aa54dd1f3aa23bb1a54dd2913e5add43e38c92e6fa1f341f78a52c506c65328b",
+      "original_sha256": "df4a61b27f629c0339ca2bab90f958bdbdcac3db07d5f3ad41b96b8e4580e763",
+      "reference_sha256": "e7aee222b08cf08b42a916478d86588da36864eb118de5cde71e192127e2946f",
+      "original_format": "PDF",
+      "bytes": 974271,
+      "reading_id": "bowker-star-sorting-things-out",
+      "written_language": "English",
+      "tokens": 2619,
+      "lines": 13626,
+      "language": "English"
+    },
+    {
+      "id": "caulfield-wineburg-verified",
+      "title": "Verified: How to Think Straight, Get Duped Less, and Make Better Decisions about What to Believe Online",
+      "edition": "Mike Caulfield and Sam Wineburg. University of Chicago Press, 2023. Ebook ISBN 978-0-226-82984-5.",
+      "reference": "references/reference-caulfield-wineburg-verified.md",
+      "raw_sha256": "d6eeac19e50e918a3457d3d4246414c0e025adf93724f70792ff5d60f966ff6c",
+      "original_sha256": "7d8c71ac907877cabea7c8489d0007383ab22c33c2bb00e7a5f39e21f6b3ba7a",
+      "reference_sha256": "ebb02b17c42e3847d538c23456cc62ec0378cc12fce55839ef42347519595661",
+      "original_format": "EPUB",
+      "bytes": 503648,
+      "reading_id": "caulfield-wineburg-verified",
+      "written_language": "English",
+      "tokens": 2727,
+      "lines": 4935,
+      "language": "English"
+    },
+    {
+      "id": "howell-prevenier-from-reliable-sources",
+      "title": "From Reliable Sources: An Introduction to Historical Methods",
+      "edition": "Martha Howell and Walter Prevenier. Cornell University Press, 2001.",
+      "reference": "references/reference-howell-prevenier-from-reliable-sources.md",
+      "raw_sha256": "c188b1e8fd7c7157d64c3228b7fbdda3a9593f68299caefd31618fbdf79f1585",
+      "original_sha256": "4f83b187fa6838bb3b87d591c4b5cada34f410dac9c1618ef4f4b38353bcbb69",
+      "reference_sha256": "e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d",
+      "original_format": "PDF",
+      "bytes": 562409,
+      "reading_id": "howell-prevenier-from-reliable-sources",
+      "written_language": "English",
+      "tokens": 2665,
+      "lines": 5222,
+      "language": "English"
+    }
+  ]
+}

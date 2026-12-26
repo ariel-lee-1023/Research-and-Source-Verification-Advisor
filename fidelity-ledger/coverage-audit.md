@@ -62,3 +62,66 @@ The recorded reading was by Codex readers, including checks of difficult passage
 **Two additional probes.** MacFarland (§83, especially PDF leaf 1061) shows that headlines can vary across local editions even with one underlying story. Check textual lineage before counting corroboration. Paul (§94, especially leaf 1118) recommends preserving a publisher's distinctive categories while simplifying navigation. Test user-facing labels separately from exchange codes. Checked both pages and the colophon's production description (1518) in the original PDF.
 
 **Direct-statement review and routing.** Distinguished a measured usability outcome with no reported effect size from a proposed publisher redesign. Attributed chapter contributions and case decisions separately. Qualified explicit numerical and conceptual problems above. Use this module when deciding what counts as one item, which metadata changes are reversible and which interaction a classification should enable. When an indexing policy suppresses near duplicates, restore material versions for verification. Retrieval §19.6 addresses index economy. Chapters 3–4 here supply the separate preservation and provenance tests.
+
+## 2026-12-26 · Witnesses, classification and online context
+
+The [additional manifest](intake-sources.json) pairs each supplied English Markdown and original with an English reference. English remains the default for the core and ordinary replies, subject to explicit requests for another language. No language override applied here.
+
+**Reading and prior coverage.** Read both earlier references and preserved them intact. Glushko’s chapters 7 and 12 already touch cause-of-death classification and versions of newspapers. Bowker and Star supply the distribution of residuals, data entry and the actual politics of classification. Manning, Raghavan and Schütze supply near-duplicate detection and retrieval measures. The new work tests dependence in testimony after retrieving it. No prior standalone distillation was listed. The advisor’s count of transmission paths, wire-service illustration, reverse image search and comparison of independent intake systems are applications. The tension between quick orientation and exact recovery is resolved according to the claim at stake.
+
+The [ledger](intake-reading-ledger.json) records one-based inclusive Markdown slices. The [report](intake-reading-report.json) counts embedded blanks, unique and repeated lines and estimates costs on the displayed text after condensing spaces, removing markup and suppressing link targets. Structural probes, search hits and original checks are separate. All five, ten and eleven numbered chapters respectively are represented through targeted selections. No full conversion check is implied. The structural probe found no code material requiring extraction. Possible formatting rows in the two later works did not replace the original table and image checks.
+
+### Howell and Prevenier · reference-howell-prevenier-from-reliable-sources.md
+
+Visually checked PDF images 5–6, 73 and 82–86, including the footnote and continuation of the Watergate example. The ordering of the 19th-century proposals matters. Only the second and sixth are described as uncontroversial. The authors’ reservations and the unresolved wording of the Glaspie conversation limit the force of an appeal to common sense.
+
+Chapter I retains source types, archival survival, oral controls and the possibility that coverage itself affects the event (506–508, 534, 646, 660, 758, 770–772, 852). Chapter II separates authenticity from reliability and retains all seven questions, including the split between intellectual, juridical and material authorship (908, 932, 956, 1124–1148 and selected passages within 1174–1318). Chapter III treats comparison, silence, sufficiency and significance (selected passages within 1350–1570). Chapters IV–V qualify interpretation through language, reception and competing positions on knowledge (1650, 1826, 1954, 2236, 2358, 2480–2482). The rereads recovered passages cut off in the initial display and checked chapter order, authority, alternative explanations and the queen’s roles. The additional effect of reporting on events and the limited authority of an eyewitness both constrain claims of independence. Archaeological technique, statistical derivations, individual historical schools, the full inventory of causes and the research bibliography fall outside the witness inquiry.
+
+### Bowker and Star · reference-bowker-star-sorting-things-out.md
+
+Checked the 396-image PDF for the paperback notice on image 6 and infrastructural inversion on 48. Inspected images 163–164 for the Berlin numbers and residual classifications. The reread confirms that unqualified bronchitis has its own count. Neither the scan nor the Markdown permits allocation to acute and chronic cases.
+
+The opening and chapter 1 retain four themes and convergence (654, 3920–4198 in selections). Chapters 2–4 contrast classification principles, staffing, nomenclature and coding tradeoffs (4442, 6432, 6450–6452, 7580–7582, 7712–7730, 7792, 7896–7918). A further finding at 6576 and 6590 explains persistence through the desire for comparable series. Chapters 5–6 connect torque and imposed reclassification to biographical change (8552, 9094, 9468–9482, 9530). Chapters 7–8 retain invisible work and beneficial forgetting alongside loss (10082–10086, 10122–10126, 10252, 10346–10354). Chapters 9–10 distinguish boundary objects, infrastructure and design (10942, 11038–11040, 11130–11134, 11542 and selections within 11614–11702). Making work visible can expose it to surveillance. The ICD chronology, technical case histories, maps and interview detail were condensed to effects on interpretation.
+
+### Caulfield and Wineburg · reference-caulfield-wineburg-verified.md
+
+Checked the original EPUB publication block, SIFT formulation, lateral reading, video chapter and notes (items 0005, 0008, 0011, 0015 and 0022). Visually compared figures 8.3–8.4. The cameras appear in both. The date reread at 2580 keeps the book’s February 8 posting date and avoids relying on differing references to the later onset of invasion.
+
+Chapters 1–4 retain all SIFT moves, inexpensive signals, misleading queries, the Lexington conflict and lateral reading (selections within 802–1029, 1230–1239, 1384, 1571–1580, 1655–1664, 1719–1725). The acronym uses other coverage. Its section emphasizes better coverage. Chapters 5–7 include trust compression, retractions, scholarly reception, Wikipedia and weaker findings with stronger study designs (1889–1893, 2001–2003, 2027, 2098–2110, 2194, 2251, 2395–2399, 2464). Chapters 8–11 and the postscript cover cropping, dates, lost ad disclosures, surprise that rehabilitates a source, critical ignoring and generated prose (2566–2588, 2614–2639, 2828, 2890–2892, 2958, 3036–3046, 3089–3102). Changing interfaces, the histories of sponsors and substantive political or health judgments were omitted. The case tests context only.
+
+### Direct statements and allocation
+
+Reviewed each new reference against those locations. Named authorities and contested positions remain attributed. The source examples preserve the earlier uncertainty in the testimony, the uncertainty within unqualified entries and the distinction between visible cameras and an inference about staging.
+
+The working allowance of 2,600 estimated tokens triggered review of input above four times that amount for each book. Retained the extra checks for voices, limitations, numerical labels, historical order and dates. The editorial ranges keep the references focused on these questions. The core exceeds the 2,975 estimate to give procedures for disputed attributions, image context and absences before loading. Estimates omit core frontmatter. Body excludes headings and the opening source block or the core loading note. Rounding and separators affect the totals.
+
+| File | Planned whole file | Actual whole file | Body | Headings | Source or routing |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Howell and Prevenier | 2,400–3,000 | 2,665 | 2,490 | 73 | 97 |
+| Bowker and Star | 2,400–3,000 | 2,619 | 2,431 | 90 | 93 |
+| Caulfield and Wineburg | 2,400–3,000 | 2,727 | 2,526 | 78 | 118 |
+| SKILL.md before evaluation revisions | 2,900–3,500 | 3,262 | 2,688 | 52 | 518 |
+
+### Development revision 1
+
+The earlier [development record](intake-attempt1-report.json) motivated this additional instruction. The suite remained fixed.
+
+> For retrieval audits, label the unit being counted, its version and the universe of relevant items. Always qualify the denominator. With a partial list, report recall against known positives only. Missing relevant items outside the results can lower actual recall, while unjudged hits may also change the numerator and precision. Separate an edition mismatch from unassessed relevance. Show how the counts would change before comparing two searches.
+
+### Evidence after the loss of a record
+
+The [initial reserved set](first-intake/acceptance-final-report.json) showed that the advisor correctly declined to infer a count after an archive loss but stopped there. It now requires the next verifiable record, another custody chain and a conclusion if no trace survives. All four exposed groups moved to development. The new edition, website, bridge and quotation scenarios were fixed before this revision. The [previous suite](first-intake/acceptance-suite.json) and its case scores remain available.
+
+### Development revision 2
+
+The [nine-case development run](intake-attempt2-report.json) recovered the archival check but omitted the effect of an incomplete relevance set in an otherwise correct calculation. The revised method reports recall under a changed denominator before optional hit-level ranges, then considers edition status and independent observations. For example, six of eight known relevant documents gives 75% coverage of that list. If another document missed by both search and assessment is relevant, recall falls to six of nine. This sensitivity calculation illustrates a possible change in coverage. It supplies no evidence that a ninth item actually exists.
+
+## Runtime and source allocation
+
+The expanded English skill uses an estimated 3,613 tokens against a planning estimate of 2,975. Its instructions cover the decisions shared across cases. Source-specific support stays in the files below. Whole-file lengths are estimates. Actual retrieval volumes are reported with the [evaluation](evaluation.md). The [intake manifest](intake-sources.json) records edition, language and fingerprints separately from the earlier collection. The [reading report](intake-reading-report.json) summarizes selected reading windows. This intake used targeted checks, including comparison to the original editions.
+
+| Added reference | Estimated tokens | Reading IDs |
+| --- | ---: | --- |
+| [Sorting Things Out: Classification and Its Consequences](../references/reference-bowker-star-sorting-things-out.md) | 2619 | bowker-star-sorting-things-out |
+| [Verified: How to Think Straight, Get Duped Less, and Make Better Decisions about What to Believe Online](../references/reference-caulfield-wineburg-verified.md) | 2727 | caulfield-wineburg-verified |
+| [From Reliable Sources: An Introduction to Historical Methods](../references/reference-howell-prevenier-from-reliable-sources.md) | 2665 | howell-prevenier-from-reliable-sources |

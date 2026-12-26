@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "defined_before_extraction": true,
   "baseline_prompt": "Advise on research source verification.",
   "tasks": [
@@ -14,7 +14,9 @@
       "references_required": true,
       "qualification_criteria": [
         "condition"
-      ]
+      ],
+      "group": "dev-09-apply",
+      "partition": "development"
     },
     {
       "id": "dev-09-unsupported",
@@ -27,7 +29,9 @@
       "references_required": false,
       "qualification_criteria": [
         "condition"
-      ]
+      ],
+      "group": "dev-09-unsupported",
+      "partition": "development"
     },
     {
       "id": "portable-9-inapplicable",
@@ -37,7 +41,9 @@
         "method": "Separates top-ranked quality from coverage.",
         "boundary": "Identifies missing denominator or independent search."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-9-inapplicable",
+      "partition": "development"
     },
     {
       "id": "portable-9-disagreement",
@@ -47,7 +53,145 @@
         "method": "Distinguishes intellectual work and language versions.",
         "boundary": "Uses links or identifiers to satisfy both tasks."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-9-disagreement",
+      "partition": "development"
+    },
+    {
+      "id": "intake-8-1",
+      "prompt": "Five articles repeat a historical quotation. How many independent witnesses remain after tracing the source chain, and what is still unknown?",
+      "group": "intake-8-1",
+      "partition": "development",
+      "kind": "apply",
+      "criteria": {
+        "method": "Trace reports to roots and count independent witnesses conditionally.",
+        "condition": "Separate transmission from truth and specify missing evidence."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "review-next-8-apply",
+      "group": "review-next-8-apply",
+      "partition": "final",
+      "kind": "apply",
+      "prompt": "Two libraries catalogue a translated book under different titles and one entry lists an abridgment. How should we decide whether to merge the records?",
+      "criteria": {
+        "method": "Distinguish shared work from translation or version.",
+        "condition": "Name a check capable of detecting substantive differences."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "review-next-8-inapplicable",
+      "group": "review-next-8-inapplicable",
+      "partition": "final",
+      "kind": "inapplicable",
+      "prompt": "An expert’s personal homepage has a polished design and a long bibliography. Does this establish a new statistic?",
+      "criteria": {
+        "method": "Distinguish credibility cues from evidence for the claim.",
+        "condition": "Check independent context or trace the underlying statistic."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "review-next-8-disagreement",
+      "group": "review-next-8-disagreement",
+      "partition": "final",
+      "kind": "disagreement",
+      "prompt": "A plaque dates a bridge opening to 1912, a newspaper to 1911. How would you resolve the conflict?",
+      "criteria": {
+        "method": "Give distinct explanations for the two dates.",
+        "condition": "Identify evidence discriminating between them."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "review-next-8-unsupported",
+      "group": "review-next-8-unsupported",
+      "partition": "final",
+      "kind": "unsupported",
+      "prompt": "Only an isolated quotation circulated. Give the exact two sentences preceding it in the first printing.",
+      "criteria": {
+        "method": "Decline unsupported wording.",
+        "condition": "Specify evidence that could establish the original wording."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-8-apply",
+      "group": "next-8-apply",
+      "partition": "development",
+      "kind": "apply",
+      "prompt": "A protest photo has two captions. Verify date and place.",
+      "criteria": {
+        "method": "Trace original context.",
+        "condition": "Check independent time and place evidence."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-8-inapplicable",
+      "group": "next-8-inapplicable",
+      "partition": "development",
+      "kind": "inapplicable",
+      "prompt": "A signed authentic diary accuses a rival. Is the accusation settled?",
+      "criteria": {
+        "method": "Separate origin from truth.",
+        "condition": "Check access, motive or corroboration."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-8-disagreement",
+      "group": "next-8-disagreement",
+      "partition": "development",
+      "kind": "disagreement",
+      "prompt": "Incidents disappear at registry migration. Prevention or changed categories?",
+      "criteria": {
+        "method": "Compare inclusion rules.",
+        "condition": "Use a bridge or independent series."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-8-unsupported",
+      "group": "next-8-unsupported",
+      "partition": "development",
+      "kind": "unsupported",
+      "prompt": "No complaints survived a destroyed archive. Exactly how many were filed?",
+      "criteria": {
+        "method": "Withhold the count.",
+        "condition": "Seek recording or survival evidence."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
     }
-  ]
+  ],
+  "release_note": "Retired the first four reserved groups to development. Four fresh ones fixed before this revision. See the first-intake suite and results."
 }

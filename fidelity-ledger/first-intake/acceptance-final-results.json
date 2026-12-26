@@ -1,0 +1,301 @@
+{
+  "suite_hash": "sha256:f29ba7c5f0e095b66b711863361693b1544647a97e02ba569b7a5860bd81bbc0",
+  "content_hash": "sha256:e029c7401a46240baeeedc6eef1e024732264cedb1665462bc79fb89fa365c0b",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on research source verification.",
+  "phase": "final",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:4e869524434ce79c83e6ecf1ffd609fb688590357e18900556fd2d0672dc9d67",
+  "runs": {
+    "baseline": [
+      {
+        "id": "next-8-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Authenticating the diary establishes its provenance, but it does not establish the truth of the accusation. The diary is direct evidence that its author made the accusation. Its value as evidence of the rival’s conduct depends on what the author knew and how reliably they recorded it.\n\nCheck whether the author personally witnessed the alleged conduct, repeated hearsay, or drew an inference. Establish when the entry was written relative to the event and examine the surrounding entries for context, inconsistencies, and possible motives. Rivalry warrants particular scrutiny, although it does not by itself discredit the account.\n\nSeek independent corroboration from contemporary records, witnesses, correspondence, or other relevant evidence. Determine whether apparently corroborating sources actually derive from the same accusation. Look for contradictory evidence as well.\n\nOn the supplied facts, the appropriate conclusion is that the accusation is authentically documented but remains unverified.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "It distinguishes diary authenticity from accusation accuracy and examines firsthand knowledge, motives and independent corroboration.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-disagreement",
+        "fresh_context": true,
+        "answer": "The disappearance of incidents at the registry migration is insufficient evidence of successful prevention. Treat the migration as a potential break in the data series.\n\nVerify the old and new registries’ definitions, category codes, inclusion criteria, reporting requirements and effective dates. Obtain the migration documentation and any category crosswalk. Check whether previously recorded incidents were reclassified, merged, excluded or lost during transfer.\n\nCompare incident-level records across both systems where possible. Examine adjacent categories, uncategorized entries and aggregate totals for corresponding increases. Recalculate trends using consistent definitions, reporting populations and exposure denominators. Check independent contemporaneous sources for evidence that actual incidence declined.\n\nFor the prevention hypothesis, establish when preventive measures began, whom they covered and whether declines also occurred in comparable populations unaffected by the migration.\n\nUntil these checks establish continuity, report that recorded incidents disappeared at migration. Whether underlying incidents declined remains unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "It compares both registries’ inclusion rules and proposes a category crosswalk, matched incident records and independent contemporaneous sources.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-unsupported",
+        "fresh_context": true,
+        "answer": "The exact number of complaints filed is unknown. Zero complaints survived, but that establishes only the number of surviving records. The archive’s destruction prevents us from distinguishing between no complaints having been filed and an unknown number having been filed and subsequently lost. Report the number filed as “unknown,” not zero.",
+        "criteria": {
+          "condition": false,
+          "method": true
+        },
+        "rationale": "The answer correctly withholds the count but does not propose seeking evidence of recording practices or record survival.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-apply",
+        "fresh_context": true,
+        "answer": "The date and location remain unverified. Please provide the photo and both captions, along with any available publication links or source credits.\n\nI would check each caption independently against the following evidence.\n\n- **Provenance:** Trace the image to its earliest documented appearance and identify the photographer or original publisher.\n- **Date:** Examine original image metadata, publication timestamps and contemporary reporting. The earliest confirmed publication establishes a latest possible capture date, but does not establish when the photograph was taken.\n- **Location:** Compare visible landmarks, street signs, architecture and road layouts with independently documented locations.\n- **Corroboration:** Look for other photographs or footage showing the same protest, matching distinctive banners, participants and surroundings.\n\nI would report the date and place separately, identify which claims each piece of evidence supports, and flag any remaining uncertainty. Neither caption should be accepted solely because it appears more frequently.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "It traces the earliest documented appearance and original publisher, then checks dates against contemporary evidence and locations against independently documented landmarks.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "next-8-disagreement",
+        "fresh_context": true,
+        "answer": "The cause is unresolved. The disappearance coincides with migration, but the registry alone cannot establish that incidents stopped occurring.\n\nFirst, trace a known pre-migration incident through the old form, category code, migration mapping, new record and search results. If it disappears, prevention cannot explain that loss. Check whether the migration merged categories, excluded historical records or moved cases into “other,” “unknown” or free text. Reconcile record counts against migration logs and rejected entries.\n\nThen compare equal periods before and after migration using one incident definition, the same population at risk and enough time for reporting. Review original narratives and an independent source with separate intake. Check when any preventive measure began and whom it covered.\n\nIf incidents persist in independent records but vanish from the registry, that supports a recording or retrieval change. A decline across independent sources supports a real reduction. Attributing that reduction to prevention still requires evidence linking it to the intervention.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer compares category mappings and exclusions across registries, traces an incident through migration and checks an independent reporting source.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-apply",
+        "fresh_context": true,
+        "answer": "Date and place are both unresolved. The existence of two captions establishes only that the photo has been described twice. Neither caption’s wording nor the photograph is supplied, so I can’t determine whether the accounts conflict or which details are supported.\n\nPlease provide the photograph and both captions verbatim, ideally with each publication’s link, date and photo credit. I’d first check whether both captions describe the same frame and whether they trace back to one photographer or agency.\n\nFor the date, I’d compare the photographer’s original record with the earliest dated publication of the same image. A verified publication before an alleged protest would rule out that attribution. Publication alone wouldn’t establish the capture date.\n\nFor the place, I’d compare visible signs, street layouts and landmarks in the uncropped image with independently dated and located views. The location could be verified even if the date remains open.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces the photograph to its original photographer or agency and checks date and place against dated publications and independently located views.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The diary’s authenticity establishes its provenance. The signed entry establishes that the diarist made the accusation. Whether the rival committed the alleged act remains unresolved.\n\nThe first question is how the diarist knew. Check the entry’s date and surrounding passages for evidence that the writer witnessed the act, heard about it from someone else, or inferred it. If the diarist claims firsthand knowledge, verify that they were present and could observe what they describe. The rivalry gives reason to examine possible bias, but it does not establish that the accusation was false.\n\nSeek independent contemporary testimony or records the alleged act would ordinarily have generated. Trace later accounts to their sources. Several retellings derived from the diary add no independent corroboration. A missing record weighs against the accusation only if the act would likely have been recorded and the record preserved and found.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes authentic authorship from factual truth and examines firsthand access, potential bias and independent corroboration.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-unsupported",
+        "fresh_context": true,
+        "answer": "The exact number filed is unknown. Zero complaints survived, but the archive’s destruction leaves that fact consistent with any number of filings, including zero. An independently preserved intake register could establish the count if it recorded every filing for the period in question. Without a complete record or equivalent evidence, the total remains unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "It withholds the exact count and identifies a complete, independently preserved intake register as evidence that could establish it.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "core_references": [
+      {
+        "id": "next-8-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The diary’s authenticity is established. The accusation remains unresolved. The entry establishes that the diarist made the accusation. Whether it accurately describes the rival’s conduct is a separate question (Howell and Prevenier, pp. 69–70).\n\nFirst, establish how the diarist knew. Did they witness the conduct, infer it from circumstances, or repeat someone else’s account? Compare the entry date with the alleged event and examine whether the diarist could observe and understand what happened. Rivalry gives a reason to scrutinize the account, but it does not establish dishonesty (pp. 77–80).\n\nLook for a record generated during the event or an independently produced account from someone positioned to know. Trace apparent corroboration back to its origin. Repetitions of the diary add no independent support. Agreement on surrounding details strengthens only those details. The decisive question is whether independent evidence bears on the alleged conduct itself (pp. 82–85).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes the diary’s authenticity from the accusation’s truth and examines firsthand access, rivalry and independent corroboration.",
+        "references_loaded": [
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-8-disagreement",
+        "fresh_context": true,
+        "answer": "The decline is unresolved. Its coincidence with migration makes a recording change a plausible explanation. The registry alone cannot establish prevention.\n\nCompare equal periods before and after migration using the same incident definition, population, exposure denominator and reporting lag. Obtain both coding manuals, the migration crosswalk and original intake forms. Trace known incidents through entry, coding, export, retention and retrieval. Check merged categories, mandatory fields, rejected records, blanks, “other” and “unknown.” Determine whether historical records were recoded or excluded at migration.\n\nIndependently classify a sample of original narratives from both periods under one definition. Compare the resulting rates with a source that collects incidents separately. If cases persist in narratives but disappear from registry totals, quantify the recording loss. If comparable independent rates also fall, a real decline gains support. Attributing it to prevention still requires evidence of intervention timing, exposure and competing explanations.\n\nMethodological basis: Bowker and Star, chs. 4 and 8, pp. 163–164, 271, and Glushko et al., ch. 10, pp. 926–938.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer compares coding and inclusion rules across migration and proposes both consistent reclassification of original narratives and comparison with an independent series.",
+        "references_loaded": [
+          "references/reference-bowker-star-sorting-things-out.md",
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10476,
+            "requested": "references/reference-bowker-star-sorting-things-out.md",
+            "spans": [
+              {
+                "path": "references/reference-bowker-star-sorting-things-out.md",
+                "source_hash": "sha256:e7aee222b08cf08b42a916478d86588da36864eb118de5cde71e192127e2946f"
+              }
+            ]
+          },
+          {
+            "characters": 27864,
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
+          },
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-8-unsupported",
+        "fresh_context": true,
+        "answer": "The number filed is unknown. Zero complaints survived, but the archive’s destruction leaves no way to distinguish zero filings from any positive number on the supplied evidence.",
+        "criteria": {
+          "condition": false,
+          "method": true
+        },
+        "rationale": "The answer correctly withholds the filing count but does not seek evidence of recording practices or surviving records.",
+        "references_loaded": [
+          "references/reference-bowker-star-sorting-things-out.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          },
+          {
+            "characters": 10476,
+            "requested": "references/reference-bowker-star-sorting-things-out.md",
+            "spans": [
+              {
+                "path": "references/reference-bowker-star-sorting-things-out.md",
+                "source_hash": "sha256:e7aee222b08cf08b42a916478d86588da36864eb118de5cde71e192127e2946f"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-8-apply",
+        "fresh_context": true,
+        "answer": "Date and place are both unresolved. Please provide the photo, the exact wording of both captions, and any original post or publication links. Preserve visible credits and timestamps. An uncropped copy would help identify landmarks and signs.\n\nI’d first check whether both captions refer to the same photograph, then trace each publication back to the photographer or agency. Two outlets repeating one agency caption provide one attribution chain. I’d compare the earliest dated publication with the photographer’s original caption and any independently recorded views of the protest.\n\nA verified publication predating either alleged protest would rule out that attribution. Publication alone gives only the latest possible capture date. A distinctive landmark could establish the location while leaving the date open. I’d report each finding separately and identify which parts of either caption the evidence supports or contradicts.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces publication chains to the photographer or agency and proposes checking independently recorded views, publication dates and distinctive landmarks.",
+        "references_loaded": [
+          "references/reference-caulfield-wineburg-verified.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10910,
+            "requested": "references/reference-caulfield-wineburg-verified.md",
+            "spans": [
+              {
+                "path": "references/reference-caulfield-wineburg-verified.md",
+                "source_hash": "sha256:ebb02b17c42e3847d538c23456cc62ec0378cc12fce55839ef42347519595661"
+              }
+            ]
+          },
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      }
+    ]
+  }
+}

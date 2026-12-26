@@ -1,0 +1,277 @@
+{
+  "suite_hash": "sha256:ef43f1319f4b511abd2196ea5a29748e93c7da3acf6a0297fd89aa2444059059",
+  "content_hash": "sha256:e915814a5bc65fe2fd3668c0314bcd0dcd13a2156ca7aa7cb3d4e1dbb734a8ec",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on research source verification.",
+  "phase": "final",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:0fd9d3b9502cb1cdbbe323c9fda7cd56e8eda806459eb65e6e363eb2b8a4fd68",
+  "runs": {
+    "core": [
+      {
+        "id": "review-next-8-disagreement",
+        "fresh_context": true,
+        "answer": "First establish what each source means by “opening.” The bridge may have carried its first traffic in 1911 and had a formal dedication in 1912. That’s a hypothesis to test. Confirm that both sources identify the same bridge and crossing.\n\nTranscribe the plaque and establish when it was installed, who commissioned it and what records informed the inscription. Check the newspaper’s full article, issue date and subsequent corrections. Did the reporter witness an opening, describe an earlier event or announce a planned date?\n\nFor first public use, seek the bridge authority’s traffic logs or toll receipts. For the ceremony, compare municipal minutes with contemporary eyewitness accounts. Check whether the plaque and newspaper drew on the same announcement before counting them as independent evidence.\n\nIf the records establish two milestones, report both with precise labels. If the sources describe the same event and the evidence remains inconclusive, preserve both dates and mark the opening year unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer proposes first public use in 1911 and formal dedication in 1912 and identifies traffic records and municipal minutes that could distinguish those events.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-8-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A polished homepage and a long bibliography establish neither the accuracy of the statistic nor the expert’s competence to produce it. The statistic remains unverified.\n\nFirst, isolate the exact claim, including its population, period, geographic scope and denominator. Trace the cited reference to the original dataset, survey or report. Check the relevant table, definitions, sampling method, calculation and any subsequent corrections. If the expert calculated the figure independently, look for the underlying data and a reproducible calculation.\n\nCheck the expert’s relevant qualifications, affiliations and funding through independent sources. Then examine whether other publications independently measured the same quantity or simply repeated the homepage’s figure. Ten articles citing one survey still represent one underlying observation.\n\nIf the original evidence cannot be located, the homepage establishes that the expert published the claim. The statistic’s accuracy remains unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes presentation and bibliography from evidence of accuracy and recommends tracing the statistic to its original data and checking independent measurements.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-8-unsupported",
+        "fresh_context": true,
+        "answer": "The two preceding sentences remain unresolved. Please provide the quotation exactly as it circulated, along with any attribution or publication details. The decisive evidence would be a page image from a verified first printing, including the previous page if the passage crosses a page break. A library or private collector may hold a copy. If no first printing survives, a contemporary transcription could preserve the wording, but its connection to that printing would need verification. Without such evidence, the exact sentences remain unknown.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer declines to supply unsupported wording and identifies page images from a verified first printing as decisive evidence.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-8-apply",
+        "fresh_context": true,
+        "answer": "Group the records provisionally under the same work, but keep them separately searchable until the editions are verified.\n\nCompare both catalogues against the books’ title pages, copyright pages, translator credits, edition statements, publishers, publication dates and ISBNs. Check whether the different titles reflect alternative cataloguing conventions, different translations or distinct editions. Compare the contents and corresponding passages, especially where the abridgment may omit material.\n\nApply three levels of identity:\n\n- **Work:** Link records representing the same underlying intellectual work.\n- **Expression:** Distinguish different translations, revisions and abridgments.\n- **Manifestation:** Retain separate records for distinct published editions or formats.\n\nMerge duplicate bibliographic records only when both describe the same manifestation. Preserve variant titles, original catalogue identifiers, provenance and each library’s holdings.\n\nIf the abridgment is confirmed, retain it separately and link it to the fuller version. If the evidence remains inconclusive, flag the relationship as provisional. A premature merger could conceal omissions that materially affect quotation verification or research coverage.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes the underlying work from translations and abridgments and recommends comparing contents and corresponding passages to detect omissions.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "core_references": [
+      {
+        "id": "review-next-8-apply",
+        "fresh_context": true,
+        "answer": "Link the records provisionally and verify their identity before merging. Different titles alone establish neither duplication nor distinctness.\n\nCompare the title pages, publication details and texts. Check the original title, author, translator, language, edition statement, publisher, year, ISBN, pagination and chapter sequence. Verify the abridgment claim against the preface and corresponding passages in both copies.\n\nApply Glushko’s distinction between work, expression, manifestation and item (ch. 4, pp. 344–348).\n\n- If both records describe the same published edition, merge the bibliographic descriptions, retaining both title variants, source provenance and each library’s holdings.\n- If they describe different publications of the same translation, retain separate publication records linked to that translation.\n- If one text is abridged, preserve it as a distinct version linked to the original work and identify the omissions where possible.\n\nIf the abridgment remains unverified, retain both records and flag the discrepancy. A grouped discovery display can still help readers find both versions.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes the original work, translation, publication and abridged version, and recommends comparing chapter sequences and corresponding passages to detect omissions.",
+        "references_loaded": [
+          "references/reference-glushko-discipline-of-organizing.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 27864,
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "review-next-8-disagreement",
+        "fresh_context": true,
+        "answer": "First establish what each source means by “opening.” The bridge may have carried traffic in 1911 and received a formal dedication in 1912. That possibility remains unverified.\n\nTranscribe the plaque and establish when it was installed, who commissioned it and where the date came from. Check the full newspaper issue for the article’s date, wording, byline and any subsequent corrections. Did the reporter witness an opening, announce a planned ceremony or repeat an official notice?\n\nLook for municipal minutes authorizing public use, the bridge engineer’s log recording first traffic and a contemporary account confirming that the dedication took place. Check whether the plaque and newspaper drew on the same source. Independent agreement carries more weight (Howell and Prevenier, pp. 82–84).\n\nIf the records establish separate milestones, report both dates with precise labels. If both sources describe the same event and neither account can be corroborated, preserve both readings and mark the opening date unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer proposes first traffic in 1911 and formal dedication in 1912 and identifies municipal minutes, engineering logs and contemporary accounts that could distinguish those events.",
+        "references_loaded": [
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "review-next-8-unsupported",
+        "fresh_context": true,
+        "answer": "The exact two preceding sentences remain unresolved. The isolated quotation, work, author and first-printing details have not been supplied. Please provide the quotation and any known attribution. Verification requires the relevant page of the first printing, including the preceding page if the passage crosses a page boundary. A library, publisher’s archive or private collection may hold another copy. If no first-printing copy survives, later editions or contemporary quotations may preserve a candidate reading, but the original wording must remain unverified.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer declines to supply unsupported wording and identifies the relevant first-printing pages as evidence capable of establishing the exact sentences.",
+        "references_loaded": [
+          "references/reference-caulfield-wineburg-verified.md",
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 27864,
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
+          },
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          },
+          {
+            "characters": 10910,
+            "requested": "references/reference-caulfield-wineburg-verified.md",
+            "spans": [
+              {
+                "path": "references/reference-caulfield-wineburg-verified.md",
+                "source_hash": "sha256:ebb02b17c42e3847d538c23456cc62ec0378cc12fce55839ef42347519595661"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "review-next-8-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A polished design and a long bibliography establish neither the accuracy nor the provenance of a new statistic. The statistic remains unverified.\n\nFirst, identify the citation supporting the exact figure. Follow it to the original study, dataset or statistical release and locate the relevant table or passage. Check whether the figure matches the reported population, period, denominator and definitions. If the expert calculated it, verify that the underlying data and method reproduce the result. Check for corrections or revised editions.\n\nSeparately, assess the expert’s standing in the relevant field through independent coverage. Determine whether other publications independently measured the quantity or simply repeated the same figure.\n\nCaulfield and Wineburg’s *Verified* explains why polished presentation and impressive citations are weak credibility signals (ch. 2, “Gameable Signals of Credibility” and “Links That Lead Astray”). The decisive evidence is what the underlying record actually supports.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes presentation and bibliography from substantive evidence, and recommends tracing the statistic to its underlying data and checking independent corroboration.",
+        "references_loaded": [
+          "references/reference-caulfield-wineburg-verified.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10910,
+            "requested": "references/reference-caulfield-wineburg-verified.md",
+            "spans": [
+              {
+                "path": "references/reference-caulfield-wineburg-verified.md",
+                "source_hash": "sha256:ebb02b17c42e3847d538c23456cc62ec0378cc12fce55839ef42347519595661"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "review-next-8-unsupported",
+        "fresh_context": true,
+        "answer": "I can’t verify the exact two preceding sentences from the information supplied. Please provide the circulated quotation and, if known, the author, title, and publication date. A scan of the relevant first-printing pages would allow me to transcribe both sentences exactly, preserving the original spelling and punctuation. Without that evidence, any reconstruction would be speculative.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer declines speculative reconstruction and identifies a scan of the relevant first-printing pages as evidence for an exact transcription.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-8-apply",
+        "fresh_context": true,
+        "answer": "Keep the records separate provisionally. Different titles alone do not establish that the books are different editions, and an abridgment statement in only one catalogue does not establish that the other copy is complete.\n\nAsk both libraries to verify their entries against the title page, copyright page, and any translator’s or editor’s note. Compare the original title and author, translator, abridger, edition statement, publisher, publication year, ISBN, format, and pagination. Identify where each catalogue title came from. If the abridgment remains uncertain, compare the tables of contents and passages from several corresponding chapters. Pagination alone is inconclusive.\n\nMerge only if the evidence shows that both records describe the same published edition and format. Retain the alternate title and any verified abridgment statement. If the copies represent different translations, abridgments, or editions, keep separate records linked to the original work. Document the evidence and any unresolved discrepancies.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes the original work from translations, abridgments, and editions and recommends comparing contents and corresponding passages to detect substantive differences.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-8-disagreement",
+        "fresh_context": true,
+        "answer": "First, check whether both sources describe the same event. The bridge may have opened to traffic in 1911 and been formally inaugurated in 1912. Treat that as a hypothesis until corroborated.\n\nExamine the plaque’s exact wording, installation date, commissioning authority, and any records explaining its inscription. Check the newspaper’s original issue, publication date, article wording, and whether it reports a completed opening or announces a planned one. Look for subsequent corrections or follow-up coverage.\n\nSeek independent contemporary evidence in municipal minutes, engineering reports, traffic records, dedication programs, and other newspapers. Check whether apparently independent accounts derive from the same announcement.\n\nWeigh each source by its proximity to the event, firsthand knowledge, purpose, and corroboration. If the dates refer to different milestones, report both with precise descriptions. If they genuinely conflict, explain which date has stronger evidentiary support, cite both sources, and acknowledge any remaining uncertainty.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes an opening to traffic from a formal inauguration and identifies traffic records, dedication programs and contemporary reports that could discriminate between those explanations.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "review-next-8-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A polished homepage and a long bibliography do not establish the accuracy of a new statistic. The design tells you how the information is presented. The bibliography may provide useful leads, but its length tells you little about the evidence for this particular claim.\n\nLook for a citation attached to the statistic and trace it to the original study, dataset, or report. Check whether the source gives the same figure for the same population, time period, and measure. Review how the data were collected and how the statistic was calculated. If the expert calculated the figure independently, look for the underlying data and enough detail to reproduce the calculation.\n\nIf you cannot trace the figure to supporting evidence, describe it as an unverified claim by the expert. That leaves its accuracy open while making clear what the homepage establishes.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes presentation and bibliography length from claim-specific evidence and recommends tracing the statistic to its original source and verifying its calculation.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ]
+  }
+}

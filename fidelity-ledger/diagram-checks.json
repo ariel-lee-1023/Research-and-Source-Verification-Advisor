@@ -1,0 +1,183 @@
+{
+  "renderers": [
+    {
+      "versions": {
+        "mermaid": "13.0.0",
+        "playwright": "1.66.1",
+        "chrome": "160.0.8195.44"
+      },
+      "charts": [
+        {
+          "id": "chart8_1",
+          "title": "Research and Source Verification Center",
+          "nodes": 6,
+          "edges": 5,
+          "labels": 6,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 544,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 529,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart8_2",
+          "title": "Research & Source Verification workflow",
+          "nodes": 7,
+          "edges": 7,
+          "labels": 9,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 751,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 731,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart8_3",
+          "title": "Repository and discovery",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 6,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 430,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 418,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart8_4",
+          "title": "Research & Source Verification sources",
+          "nodes": 10,
+          "edges": 5,
+          "labels": 10,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 528,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 514,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "versions": {
+        "mermaid": "11.12.0",
+        "playwright": "1.66.1",
+        "chrome": "160.0.8195.44"
+      },
+      "charts": [
+        {
+          "id": "chart8_1",
+          "title": "Research and Source Verification Center",
+          "nodes": 6,
+          "edges": 5,
+          "labels": 6,
+          "naturalWidth": 461,
+          "desktop": {
+            "width": 461,
+            "height": 558,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 436,
+            "minFont": 12.5
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart8_2",
+          "title": "Research & Source Verification workflow",
+          "nodes": 7,
+          "edges": 7,
+          "labels": 9,
+          "naturalWidth": 440,
+          "desktop": {
+            "width": 440,
+            "height": 860,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 703,
+            "minFont": 13.1
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart8_3",
+          "title": "Repository and discovery",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 6,
+          "naturalWidth": 439,
+          "desktop": {
+            "width": 439,
+            "height": 502,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 411,
+            "minFont": 13.1
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart8_4",
+          "title": "Research & Source Verification sources",
+          "nodes": 10,
+          "edges": 5,
+          "labels": 10,
+          "naturalWidth": 448,
+          "desktop": {
+            "width": 448,
+            "height": 630,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 506,
+            "minFont": 12.9
+          },
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    }
+  ],
+  "method": "Local offline rendering of the four Mermaid blocks. Checks include label bounds and overlap at desktop and phone widths. Host styling can vary."
+}

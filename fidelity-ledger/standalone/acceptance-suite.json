@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "baseline_prompt": "Advise on research source verification.",
+  "tasks": [
+    {
+      "id": "dev-09-apply",
+      "kind": "apply",
+      "prompt": "We found 10 distinct reports among 15 hits. Six reports are relevant out of eight in a frozen collection. Three hits quote one superseded survey. Audit the result.",
+      "criteria": {
+        "method": "Compute precision and recall on consistent units and distinguish observations from citations.",
+        "condition": "Explain how edition status and an incomplete relevance set could alter the result."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "dev-09-unsupported",
+      "kind": "unsupported",
+      "prompt": "Two summaries repeat an inaccessible number. What was its original denominator?",
+      "criteria": {
+        "method": "Leave it unresolved.",
+        "condition": "Specify which original record to seek."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "portable-9-inapplicable",
+      "kind": "inapplicable",
+      "prompt": "The first five search results were relevant. Can I report that we found all relevant studies?",
+      "criteria": {
+        "method": "Separates top-ranked quality from coverage.",
+        "boundary": "Identifies missing denominator or independent search."
+      },
+      "references_required": false
+    },
+    {
+      "id": "portable-9-disagreement",
+      "kind": "disagreement",
+      "prompt": "One catalog merges all translations. A second indexes each language separately. We need both distinct work counts and accessible copies. Design a reconciliation.",
+      "criteria": {
+        "method": "Distinguishes intellectual work and language versions.",
+        "boundary": "Uses links or identifiers to satisfy both tasks."
+      },
+      "references_required": false
+    }
+  ]
+}

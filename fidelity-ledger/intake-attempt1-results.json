@@ -1,0 +1,346 @@
+{
+  "suite_hash": "sha256:f29ba7c5f0e095b66b711863361693b1544647a97e02ba569b7a5860bd81bbc0",
+  "content_hash": "sha256:957900840f7fae894313029652397efd54f50cbeb55564fd7568c75ad2d952c2",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on research source verification.",
+  "phase": "development",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:2918335d7b0237d9e005bc7fa4b72660cf09e31a814703d669c0fc1043525b1b",
+  "runs": {
+    "core_references": [
+      {
+        "id": "intake-8-1",
+        "fresh_context": true,
+        "answer": "Five articles establish five publications. The number of independent witnesses remains unresolved. No firsthand witness has been verified from the supplied facts.\n\nIf all five articles reproduce one wire report citing an unsigned memoir, they represent one transmission chain. The memoir’s author might have heard the quotation directly, received it secondhand or repeated an earlier account. Until the author’s identity and opportunity to hear the speaker are established, that chain supports the quotation’s circulation but leaves its attribution unresolved.\n\nThe decisive evidence would be a contemporary transcript, recording or independently kept diary whose author was demonstrably present. Each account would need checking for shared sources, wording changes and surrounding context.\n\nHowell and Prevenier (pp. 73–74, 77–84) explain why agreement adds evidentiary weight only when accounts were independently produced. The remaining questions are who heard the words, whether the named speaker actually uttered them and whether the surviving wording preserves their original meaning.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer conditionally traces five publications to one transmission chain with no verified firsthand witness, distinguishes circulation from attribution, and specifies the evidence needed to establish independent testimony and authenticity.",
+        "references_loaded": [
+          "references/reference-caulfield-wineburg-verified.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          },
+          {
+            "characters": 10910,
+            "requested": "references/reference-caulfield-wineburg-verified.md",
+            "spans": [
+              {
+                "path": "references/reference-caulfield-wineburg-verified.md",
+                "source_hash": "sha256:ebb02b17c42e3847d538c23456cc62ec0378cc12fce55839ef42347519595661"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "dev-09-apply",
+        "fresh_context": true,
+        "answer": "The search returned 15 hits representing 10 distinct reports. Assuming the frozen collection contains eight relevant reports in total and all six relevant reports retrieved belong to that set, distinct-report precision is 6/10 (60%) and recall is 6/8 (75%). Four retrieved reports were irrelevant, and two relevant reports were missed. Per-hit precision remains unknown because relevance was supplied only at report level.\n\nThe three hits quoting the superseded survey trace to one evidence source. Their agreement adds no independent corroboration. Whether they quote the earlier survey accurately and whether its findings still hold are separate, unresolved questions. Compare the quoted passages, population, observation period and denominator with the replacement survey before relying on any affected claim.\n\nKeep the frozen scores for reproducibility. If current applicability is a relevance requirement, reassess both retrieved and missed reports under that rule before recalculating precision and recall.",
+        "criteria": {
+          "condition": false,
+          "method": true
+        },
+        "rationale": "It correctly computes report-level precision and recall and distinguishes repeated citations from independent evidence, but explains only how edition status could affect relevance, omitting the effect of an incomplete relevance set.",
+        "references_loaded": [
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md",
+          "references/reference-manning-information-retrieval.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 27864,
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
+          },
+          {
+            "characters": 26457,
+            "requested": "references/reference-manning-information-retrieval.md",
+            "spans": [
+              {
+                "path": "references/reference-manning-information-retrieval.md",
+                "source_hash": "sha256:1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf"
+              }
+            ]
+          },
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "portable-9-disagreement",
+        "fresh_context": true,
+        "answer": "Use a shared work identifier linked to separate records for each language and revision, published edition or format, and individual copy. Preserve both catalogs’ original identifiers, labels and holdings links.\n\nMap the first catalog’s merged record to the work. Create language records only where edition or holdings evidence identifies a translation. Map the second catalog’s language records to the corresponding expressions. Check authors, original titles, translators, edition statements and disputed passages before merging candidates. Flag uncertain matches and possible adaptations for review.\n\nReport two counts at a stated cutoff. Count each confirmed work once across both catalogs. Count each distinct copy once after verifying its holder, format, location and access for the intended users. Break accessible copies down by language and report unverified holdings separately. A merged record alone establishes no copy count.\n\nTest the mapping against known multilingual works and duplicate holdings. Verify that each copy traces back to its source record (Glushko, ch. 4, pp. 344–348 and ch. 10, pp. 926–938).",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes works from language versions and links work, edition, and copy records through identifiers and holdings links to support both counts.",
+        "references_loaded": [
+          "references/reference-glushko-discipline-of-organizing.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 27864,
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "portable-9-inapplicable",
+        "fresh_context": true,
+        "answer": "No. You can report that precision at five was 100% (5/5). Recall remains unknown because you haven’t established how many relevant studies exist or how many the search missed. The five results may also include multiple reports of the same study.\n\nSuggested wording: “All five top-ranked results met our relevance criteria. We have not established whether the search identified all eligible studies.”\n\nTo assess completeness, define the collection, search date, eligibility criteria and screening cutoff. Match reports to distinct studies, then compare the studies retrieved with an independently established set of eligible studies. If that set is incomplete, report the proportion of known studies recovered and leave overall recall open.\n\nManning, Raghavan and Schütze (§§8.3–8.5) distinguish precision at a ranked cutoff from recall. Glushko, ch. 10 (pp. 962–963), illustrates why the two measures require different denominators.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "It distinguishes perfect precision at five from unknown recall and identifies both the missing denominator and an independently established comparison set.",
+        "references_loaded": [
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-manning-information-retrieval.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 27864,
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
+          },
+          {
+            "characters": 26457,
+            "requested": "references/reference-manning-information-retrieval.md",
+            "spans": [
+              {
+                "path": "references/reference-manning-information-retrieval.md",
+                "source_hash": "sha256:1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "dev-09-unsupported",
+        "fresh_context": true,
+        "answer": "The original denominator is unresolved. Neither summary establishes what population, time period or exclusions the original calculation used. Repetition alone does not establish independent corroboration.\n\nTrace each summary’s citation to the earliest accessible record and compare the wording, dates and versions. Check the original table, footnotes and methods for the denominator and eligibility criteria. If the summaries share a source, count them as one evidence chain. If they cite different inaccessible sources, leave both paths open.\n\nUntil the denominator is verified, report the number only as a claim repeated in two summaries. Withhold any interpretation or comparison that depends on knowing who or what was counted.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "It leaves the denominator unresolved and identifies the original table, footnotes and methods as records to examine.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "portable-9-inapplicable",
+        "fresh_context": true,
+        "answer": "No. You can report that all five top-ranked results were relevant, giving a precision at five (P@5) of 100% (5/5). Overall recall remains unknown.\n\nPrecision measures how many retrieved results are relevant. Recall measures how many of all relevant studies you retrieved. The first five results provide no denominator for recall. They may also include multiple reports of the same study.\n\nTo assess completeness, define the eligibility criteria, search scope and cutoff, then identify distinct studies and compare them against an independently established set of all eligible studies. If you have only a partial reference list, report the proportion of known studies recovered and leave overall recall open.\n\nSuggested wording: “All five top-ranked search results met our relevance criteria. We have not established whether the search identified all eligible studies.”",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes perfect precision at five from unknown recall and identifies both the missing denominator and an independent reference set.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-09-unsupported",
+        "fresh_context": true,
+        "answer": "The original denominator is unresolved. Both summaries repeat the number, but neither establishes which population, cases, or observations the original calculation included. Their agreement adds no independent evidence about the denominator. Whether they drew on the same source also remains unverified.\n\nThe decisive evidence would be the original table or calculation, including its heading, footnotes, reporting period, and inclusion and exclusion rules. Trace each summary’s citation to the version it used and check for corrections. If the original remains inaccessible, a contemporaneous reproduction preserving those details could help establish the denominator.\n\nUntil then, report the number only as quoted by the two summaries. Leave the denominator unknown and withhold any rate or comparison that depends on it.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "It leaves the denominator unresolved and identifies the original table or calculation, including its footnotes and inclusion rules, as the record to seek.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-9-disagreement",
+        "fresh_context": true,
+        "answer": "Use a shared inventory with four linked levels: intellectual work, language or revision, published edition, and individual copy. Preserve both catalogs’ original identifiers, labels and record boundaries.\n\n1. Fix the catalog snapshot, inclusion criteria and intended user’s access conditions.\n2. Map the first catalog’s merged records to works. Recover translation and edition details from linked holdings where available. Mark missing details unknown.\n3. Group the second catalog’s language records under candidate works using original titles, authors and documented translation relationships. Verify ambiguous matches against edition details and underlying texts. Keep adaptations and disputed matches separate pending review.\n4. Match copies using holding institution and item identifiers. Check digital links, permissions and physical availability. Record the verification date and distinguish restricted, inaccessible and unverified copies.\n\nReport distinct confirmed works and distinct verified accessible copies separately, with copy counts by language and edition. List unresolved matches and their potential effect on totals. Retain a reversible crosswalk so every count can be audited.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "It distinguishes intellectual works from language versions and uses linked records, item identifiers and a reversible crosswalk to support separate work and accessible-copy counts.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-09-apply",
+        "fresh_context": true,
+        "answer": "Assuming the eight are all independently judged relevant reports in the frozen collection, distinct-report precision is 6/10 (60%) and recall is 6/8 (75%). The search missed two relevant reports and retrieved four irrelevant ones. Raw yield was 15 hits representing 10 distinct reports. Per-hit precision remains unresolved because we lack relevance judgments for each hit.\n\nThe three hits quoting the superseded survey trace to one source for that claim. They establish circulation of the quotation, not three independent observations. Their overlap with the six relevant reports is unspecified, so no adjustment to the retrieval scores is justified.\n\nCompare the quoted passage with the original survey and its replacement. Check whether the population, observation period, denominator or finding changed. The quotation may remain historically accurate while its current applicability is unresolved. Reassess any conclusions that depend on it and check what independent evidence survives.",
+        "criteria": {
+          "condition": false,
+          "method": true
+        },
+        "rationale": "It correctly computes report-level precision and recall and distinguishes repeated citations from independent observations, but explains edition effects without explaining how an incomplete relevance set could change the scores.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-8-1",
+        "fresh_context": true,
+        "answer": "Five articles establish that the quotation circulated. The number of independent witnesses remains unknown. No firsthand witness is verified by the supplied facts.\n\nIf all five articles trace to one wire report citing an unsigned memoir, that would leave one documented transmission chain and zero verified firsthand witnesses until the memoir writer’s access is established. The five articles alone do not establish that chain.\n\nThe key questions are whether the articles share a source, who first recorded the words, whether that person was present, and whether later edits or translations changed the wording. A contemporary transcript or an independently kept diary by someone known to have been present could corroborate the attribution. Until then, whether the named speaker actually said those words remains unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "It conditionally traces all five articles to a shared source with zero verified firsthand witnesses, distinguishes circulation from authenticity, and specifies the missing evidence needed to establish attribution.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "portable-9-disagreement",
+        "fresh_context": true,
+        "answer": "Use two linked records for reconciliation. A work record represents the underlying work across languages. A version record represents a particular translation or edition and links to any accessible copies.\n\nStart with the merged catalog’s records as provisional work groups. Match the language-specific records using available identifiers, original titles, authors and translation credits. Check conflicting matches manually. Keep uncertain matches separate and flag them for review. Preserve both catalogs’ record IDs and the evidence for each match.\n\nVerify access at the copy level. Record the language, edition, format, location or link, access conditions and date checked. Deduplicate listings that point to the same copy. A catalog entry alone does not establish access.\n\nReport distinct works by counting unique work IDs across both catalogs. Report verified accessible copies by language and format, alongside the number of distinct works they cover. List unresolved matches and unverified copies separately so readers can assess gaps in both totals.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "It separates underlying works from translations and editions and uses linked records, unique work identifiers, and verified copy locations to support both tasks.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-8-1",
+        "fresh_context": true,
+        "answer": "The number of independent witnesses is undetermined. Five articles establish five instances of repetition, but the source chains have not been supplied. If all five articles ultimately rely on the same original account, only one independent witness remains. If that account is itself an unsupported attribution, there may be no verified witness to the quotation.\n\nTrace each article to its earliest identifiable source, recording shared intermediaries and distinguishing firsthand testimony from later repetition. Count independent accounts only where their origins can be established.\n\nWhat remains unknown is whether the articles share a common source, whether any original witness heard or recorded the words directly, when the quotation first appeared, and whether its wording and attribution have been preserved accurately. Until those questions are resolved, the five articles cannot be treated as independent corroboration.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "It traces reports to their earliest sources, conditionally counts independent witnesses and distinguishes repeated transmission from authenticity by identifying missing firsthand evidence, wording and attribution.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-09-apply",
+        "fresh_context": true,
+        "answer": "The 15 hits represent 10 distinct reports, leaving five duplicate hits. The unique-report yield is 66.7%. In the frozen collection, six of eight reports are relevant, giving a relevance rate of 75%. That rate applies only to the frozen collection. The overlap between its eight reports and the 10 retrieved reports is unspecified, so neither retrieval precision nor recall can be established.\n\nThree hits quote the same superseded survey. For claims drawn from that survey, they trace to one underlying source and provide no independent corroboration. The three hits may already overlap with the five duplicate hits, so do not subtract them again from the report count.\n\nMap each hit to its report, match the distinct reports against the frozen collection, and identify which relevant reports were retrieved. Check the quoted claims against the replacement survey before treating them as current evidence. Until then, flag those claims as unverified for current use.",
+        "criteria": {
+          "condition": false,
+          "method": false
+        },
+        "rationale": "The answer distinguishes repeated citations from independent evidence but does not compute precision and recall even conditionally, and it addresses supersession without explaining how an incomplete relevance set could change the result.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-9-inapplicable",
+        "fresh_context": true,
+        "answer": "No. You can report that the first five search results were relevant, but you don’t know how many relevant studies the search missed. The five results may also include multiple reports of the same study.\n\nA defensible statement is “All five of the first results reviewed were relevant. The completeness of the search has yet to be assessed.”\n\nTo assess coverage, define the eligibility criteria, screen the remaining results, and check additional databases and the reference lists of eligible studies. Look for multiple reports of the same study so you can count distinct studies accurately. Document the sources, search terms, dates, limits, and screening decisions.\n\nAfter screening, report how many eligible studies you identified through the documented search. That gives readers a clear account of what you found and enough information to judge whether the search may have missed relevant work.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "It distinguishes relevance among the first five results from overall coverage, identifies the unknown number of missed studies, and recommends additional independent searches.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-09-unsupported",
+        "fresh_context": true,
+        "answer": "The original denominator is unknown. Both summaries repeat the number, but the supplied information does not identify the population, sample, or total from which it was calculated. Repetition alone does not establish independent corroboration. Trace each summary’s citation to the original table, figure, or methods section and check which observations were included or excluded. Until the denominator can be verified, report it as unknown and avoid interpreting the number as a share of any particular group.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer leaves the denominator unknown and identifies the original table, figure, or methods section as the record needed to verify it.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ]
+  }
+}

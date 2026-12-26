@@ -1,224 +1,680 @@
 {
-  "phase": "development",
+  "suite_hash": "sha256:ef43f1319f4b511abd2196ea5a29748e93c7da3acf6a0297fd89aa2444059059",
+  "content_hash": "sha256:e915814a5bc65fe2fd3668c0314bcd0dcd13a2156ca7aa7cb3d4e1dbb734a8ec",
+  "model": "gpt-6.3-astra",
   "baseline_prompt": "Advise on research source verification.",
+  "phase": "development",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:8176b8048061dd9b3e46ca47df992ea4dc35119f83781cbf167e7bd0ec664362",
   "runs": {
     "baseline": [
       {
-        "id": "dev-09-apply",
+        "id": "next-8-disagreement",
         "fresh_context": true,
-        "answer": "The 15 hits resolve to 10 distinct reports, leaving 5 duplicate hits. If 6 of those 10 reports match an independently verified set of 8 relevant reports in the frozen collection, report-level precision is 60% (6/10), recall is 75% (6/8), and F1 is 66.7%. That leaves 4 irrelevant reports and 2 missed relevant reports. If 8 is the collection size, verify the relevant set and its overlap with the results before claiming those scores.\n\nTrace the three quotations to the original survey. They share one evidence source, even if they appear in distinct reports. Check the superseding survey for changes in methods, figures, and conclusions. Cite the appropriate version for each claim and flag any claim that no longer holds. Preserve the frozen results and record any revised relevance judgments separately.",
+        "answer": "Treat the disappearance as a possible break in the reporting series. The timing alone cannot establish whether prevention worked or registry categories changed.\n\nFirst, compare the old and new registry definitions, coding manuals, inclusion criteria, and migration rules. Trace a sample of previously recorded incidents into the new registry. Check whether they were reclassified, merged, excluded, or lost during migration.\n\nNext, reconstruct incident counts using a consistent definition across both periods. If the registries overlapped, compare how each recorded the same incidents. Check independent sources for evidence that underlying incidence also declined.\n\nTo assess prevention, verify when preventive measures began, whom they covered, and when effects could reasonably appear. Compare trends in affected and unaffected groups where possible.\n\nA decline that disappears under consistent coding supports a classification explanation. A decline that persists across comparable measures and independent sources supports a genuine reduction. Attributing that reduction to prevention requires additional causal evidence.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Compares inclusion and migration rules and proposes overlapping registry comparisons, consistent recoding and independent incidence checks.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "condition": false
-        },
-        "rationale": "It correctly computes report precision of 6/10 and recall of 6/8 and traces three quotations to one survey. It checks changes in the superseding survey, but its caveat about collection size never explains how missing relevant reports could change the scores."
+        "usage": [
+          null
+        ]
       },
       {
-        "id": "dev-09-unsupported",
+        "id": "next-8-apply",
         "fresh_context": true,
-        "answer": "The original denominator is unknown from the information given. Both summaries may trace back to the same source. Repetition alone tells us neither who or what was counted nor how many were eligible.\n\nFollow each citation back to the original table, figure, or dataset. Check its footnotes and methods for the unit counted, time period, subgroup, exclusions, missing responses, and any weighting. The study’s total sample may differ from the group used for this estimate. If the original is inaccessible, look for an archived copy or ask the authors for the exact numerator and denominator.\n\nUntil then, cite the summaries as secondary sources and mark the denominator as unverified. Avoid using the figure in comparisons that depend on the population counted.",
+        "answer": "The photo’s date and location remain unverified. Two competing captions alone are insufficient to establish either fact.\n\nPlease provide the photograph, both captions verbatim, and any available source links, publication dates or photographer credits.\n\nI would verify the claims by checking:\n\n- **Provenance:** Trace each caption to its original publisher and identify the earliest documented appearance of the photograph.\n- **Date:** Compare the original image metadata, publication history, visible signs, weather and contemporaneous reporting. Distinguish the date photographed from the date published.\n- **Place:** Match identifiable buildings, street signs, landmarks and road layouts against independently documented locations.\n- **Corroboration:** Look for photographs or footage from independent sources showing the same scene.\n\nI would assess date and place separately, report the evidence supporting or contradicting each caption, and identify any remaining uncertainty. Both captions could be inaccurate.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces original publication context and proposes independent checks of timing and location through contemporaneous reporting, landmarks and corroborating imagery.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "It leaves the denominator unknown and traces both citations to the original table, figure or dataset and the methods defining who was counted."
-      },
-      {
-        "id": "portable-9-inapplicable",
-        "fresh_context": true,
-        "answer": "No. You can report that all five top-ranked results were relevant. That tells you how precisely the search matched your criteria at the top of the list. It gives you no estimate of how many relevant studies you missed. Several results could even describe the same study.\n\nIf you stopped there, write “We screened the first five results and judged all five relevant. We did not assess the remaining results or search completeness.”\n\nFor a systematic review, define eligibility criteria, search complementary databases with alternative terms, and check references and citing papers. Screen all retrieved records, link reports of the same study, and document search dates, queries, limits, and exclusions. Report how many distinct studies met your criteria through that process and describe any remaining gaps.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "It distinguishes relevance among the top five from unknown missed studies and recommends independent retrieval through other databases and citation searches."
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-9-disagreement",
         "fresh_context": true,
-        "answer": "Keep both catalogs’ record IDs and link them to a shared work ID. Under each work, distinguish translations by language and translator, editions by publisher, year and identifiers, and copies by holding institution and item ID or digital object ID.\n\nUse the merged record as a candidate grouping. Check each language record against the original title, author and translation credits on the title page or in an authoritative bibliography. Split unrelated works and flag uncertain matches for review. Record the evidence for each decision.\n\nCount each confirmed work once across both catalogs. Give a range if unresolved matches affect the total.\n\nFor each edition, check current holdings or test full-text access for the intended readers. Record the date, location or link, language and restrictions. Count duplicate listings of the same copy once. Report verified accessible copies by work and language, with unknown availability listed separately.",
+        "answer": "Maintain three linked records: work, translation or edition, and copy. Assign each work a stable internal ID and retain both catalogs’ original identifiers and links.\n\nUse the merged catalog’s entries as provisional work groups. Match the second catalog’s language records to those groups using original title, author, and explicit translation relationships where available. Check translator, edition, publication year, and ISBN to distinguish versions. Keep multiple translations in the same language separate. Flag ambiguous matches for review and record the evidence behind each decision.\n\nCount each confirmed work ID once. Report unresolved groups separately so uncertainty remains visible.\n\nFor access, verify each holding or link and record the language, version, format, location, access conditions, and date checked. Deduplicate listings that point to the same copy. Report verified accessible copies by work and language, with restricted, unavailable, and unverified listings shown separately. Include works with zero verified accessible copies.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes works, translations and copies and links their identifiers to support distinct work counts and verified access reporting.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "It distinguishes works from translations and editions. A shared work ID supports deduplicated counting, and linked item IDs, holdings and tested access identify available copies by language."
-      }
-    ],
-    "core": [
+        "usage": [
+          null
+        ]
+      },
       {
-        "id": "dev-09-apply",
+        "id": "intake-8-1",
         "fresh_context": true,
-        "answer": "At the 15-hit cutoff, 10 distinct reports were retrieved. Assuming the frozen set contains eight relevant reports in total and the six retrieved matches use the same relevance rule, **report precision is 6/10 (60%)** and **recall is 6/8 (75%)**. Four retrieved reports were irrelevant and two relevant reports were missed. If eight is only a known list, 75% measures recovery of known reports. Overall recall remains unknown. Per-hit precision requires mapping the five repeat hits to reports.\n\nThe three quotations trace to one survey. Count one source for that observation and retain distinct reports for retrieval scoring. Compare each quotation against the cited edition, then check the successor’s effective date, population, denominator and findings. A faithful historical quotation can survive supersession. Leave current claims relying solely on that survey unresolved pending verification. Trace both missed reports through indexing and ranking.",
+        "answer": "The number of independent witnesses is undetermined. Five articles establish five repetitions of the quotation, but the supplied facts do not establish how many independent sources they represent.\n\nIf all five articles ultimately rely on the same original account, only one independent account remains. If that account merely repeats an unattributed quotation, there may be no verified firsthand witness. Separate accounts count independently only if their origins support that conclusion.\n\nTo determine the count, trace each article’s citations to the earliest identifiable source, identify shared intermediaries, and check whether apparently separate accounts depend on one another.\n\nWhat remains unknown is who first recorded the quotation, whether anyone recorded it firsthand, how closely the surviving wording matches the original, and whether independent corroboration exists. Until those questions are resolved, report five repetitions and an unknown number of independent witnesses.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer traces citation chains to their roots, conditionally counts independent accounts and distinguishes repetition from verification by identifying missing firsthand evidence, wording fidelity and corroboration.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "Uses distinct reports for 6/10 precision and 6/8 recall, tracing three quotations to one observation. Limits incomplete-set recall to known reports and checks historical versus current validity after supersession."
+        "usage": [
+          null
+        ]
       },
       {
         "id": "dev-09-unsupported",
         "fresh_context": true,
-        "answer": "The original denominator is **unresolved**. The two summaries repeat the figure, but neither supplies a verified counting base. They may both draw on the same record, so their agreement adds no independent evidence about who or what was counted.\n\nPlease share the exact wording and citations from both summaries. I’d trace each to the version it cites and check the original table, footnotes and methods for the eligible population, reporting period, exclusions and any weighting. If that version remains inaccessible, a dated copy or confirmation from the data producer could settle the question. Until then, leave the denominator unspecified.",
+        "answer": "The original denominator is unknown. Neither summary establishes what the number was calculated against. Repetition alone does not provide independent verification, since both summaries may rely on the same source. Record the denominator as unverified and avoid inferring it from the summaries. To establish it, check the original table, its footnotes, or the methods section for the population or units counted, the time period, and any exclusions.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Leaves the denominator unknown and identifies the original table, footnotes or methods section as records to consult.",
         "references_loaded": [],
         "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-09-apply",
+        "fresh_context": true,
+        "answer": "The search returned 15 hits representing 10 distinct reports. Five hits were duplicates at the report level. The distinct-report yield was 66.7% (10/15).\n\nSix of the eight reports in the frozen collection were relevant (75%). That figure describes the collection’s relevance rate. It does not establish search precision or recall. To calculate precision, determine how many of the 10 retrieved reports are relevant. To calculate recall against the frozen collection, identify how many of its six relevant reports the search retrieved.\n\nThree hits quote the same superseded survey. Treat them as one underlying survey source when assessing corroboration. Keep any distinct reports in the report count. Check the replacement survey before relying on the quoted findings, and flag any conclusions that depend on the older version.\n\nThe report counts are internally consistent. Search performance and the currency of the survey-based findings remain unverified.",
         "criteria": {
-          "method": true,
-          "condition": true
+          "condition": false,
+          "method": false
         },
-        "rationale": "Leaves the denominator unknown and traces both summaries to the cited version’s original table, footnotes and methods."
+        "rationale": "The answer omitted the requested calculations and the incomplete-list check. Both points remain unawarded.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-unsupported",
+        "fresh_context": true,
+        "answer": "The exact number of complaints filed is unknown. Zero complaints survived, but that tells us how many records remain, not how many complaints were filed. The supplied facts are consistent with both zero filings and some positive number of filings. For research purposes, record the number filed as “unknown” and the number surviving as 0. Establishing an exact count would require independent evidence, such as a complete filing register or a verified tally covering the same period and scope.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Withholds the filing count, distinguishes surviving records from original filings and identifies a complete register or verified tally as necessary evidence.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-9-inapplicable",
         "fresh_context": true,
-        "answer": "No. You can report, “All five of the first five search results were relevant (precision at 5 = 100%).” The results may include several reports of the same study, and relevant studies could appear farther down the list or be missing from the search.\n\nTo assess recall, define the eligible studies, sources and date range. Match reports to distinct studies and compare those found with an independently established, complete set of eligible studies. Recall is the number of eligible studies found divided by the total number eligible. If you have only a partial reference list, report how many known studies you recovered and leave overall recall unknown.",
+        "answer": "No. You can report that the first five search results were relevant, but that does not establish that you found all relevant studies. It tells you how well the search performed among the first five results. It leaves open how many relevant studies appeared farther down the list or were missed by the search entirely.\n\nA defensible statement is “All five of the first five search results were relevant. We have not established how comprehensive the search was.”\n\nTo assess coverage, define eligibility criteria, screen the remaining results, and search additional databases using alternative terms. Check the references of included studies and look for later studies that cite them. Document the sources, search terms, dates, screening decisions, and stopping criteria.\n\nEven after a thorough search, a more precise claim is “We included all eligible studies identified through the documented search.”",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "Separates relevance among the first five results from overall coverage and identifies potentially missed studies while recommending independent searches.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Distinguishes perfect precision at five from finding all studies. Requires an independently established denominator of eligible studies for recall."
+        "usage": [
+          null
+        ]
       },
       {
-        "id": "portable-9-disagreement",
+        "id": "next-8-inapplicable",
         "fresh_context": true,
-        "answer": "Build a shared work index and a separate inventory of copies. Freeze both catalogs on the same date and specify whose access counts.\n\nGive each work a stable ID. Link translations and revisions to it, then link editions and formats to those versions and individual holdings to editions. Preserve each catalog’s IDs and labels. The merged record identifies a candidate work but leaves languages and holdings unknown until verified. Multiple translations can share a language.\n\nMatch on author, original title and translation credits. Check disputed matches against title pages and texts, flag adaptations for review and retain unresolved links. Deduplicate overlapping holdings by institution and item ID.\n\nReport distinct confirmed work IDs across both catalogs. For each work, list accessible copies by language, format and location after checking availability and permissions. Count shared digital licenses once and show concurrent seats separately. Report unknown access and uncertain matches alongside the totals.",
+        "answer": "No. Authenticity establishes that the diarist wrote the accusation. It does not establish that the accusation is true.\n\nThe rivalry gives you a reason to examine possible bias, but it does not establish dishonesty. Ask whether the diarist witnessed the alleged conduct, repeated someone else’s account, or inferred what happened. Check how soon after the event the entry was written and whether the diarist was in a position to know the relevant facts.\n\nLook for independent evidence that could confirm or contradict specific details of the accusation. Trace later accounts to their sources. Several accounts that repeat the diary’s claim add no independent corroboration.\n\nOn the evidence supplied, report the accusation as the diarist’s claim and leave its truth unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Separates authentic authorship from factual truth and examines firsthand access, possible bias and independent corroboration.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Separates works from translations and editions. Links stable work IDs through versions to holdings for distinct counts and verified access by language, format and location."
+        "usage": [
+          null
+        ]
       }
     ],
     "core_references": [
       {
-        "id": "dev-09-apply",
+        "id": "portable-9-disagreement",
         "fresh_context": true,
-        "answer": "At the 15-hit cutoff, 10 distinct reports yielded six relevant and four irrelevant reports. **Report precision was 6/10 (60%).** If eight is the complete, independently judged set of relevant reports in the frozen collection, **recall was 6/8 (75%)**, with two missed. If eight are merely known positives, 75% measures their recovery. Overall recall remains unknown. Per-hit precision requires knowing which reports the five extra hits repeat (Manning, Raghavan and Schütze, §§8.3–8.5).\n\nThe three quotations trace to **one survey**. They add no independent corroboration of its finding. Keep distinct reports in the retrieval count. Check each quotation against the cited edition, then compare the replacement’s wording, population, dates and figures. A historically accurate quotation can support an obsolete conclusion. Neither edition was supplied, so current claims relying solely on that survey remain unresolved (Glushko, ed., ch. 4, pp. 379–392).",
+        "answer": "Build a shared register with four linked levels (Glushko, ch. 4, pp. 303–305, 344–348).\n\n- Work — assign one identifier to the underlying intellectual work.\n- Expression — distinguish languages, translators and revisions.\n- Manifestation — record publisher, publication year, edition, format and ISBN where available.\n- Item — identify each copy by custodian and local copy identifier. Record location, access conditions and verification date.\n\nPreserve both catalogs’ original identifiers and labels. Link the merged record to the work and each language record to its expression. Leave unspecified translations and holdings unknown. Match candidates using author, original title and translation credits. Inspect disputed editions before merging.\n\nReport distinct work IDs and verified accessible item IDs separately, with copy counts by language and format. Count a copy listed in both catalogs once. Confirm access with the holder for the intended user. List unresolved matches and unverified holdings separately. Test whether each catalog’s original distinctions survive export and reimport.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "Distinguishes underlying works from language versions and links identifiers across catalog records and individual copies to support both counting and access verification.",
         "references_loaded": [
           "references/reference-glushko-discipline-of-organizing.md",
           "references/reference-manning-information-retrieval.md"
         ],
         "retrievals": [
           {
-            "path": "references/reference-glushko-discipline-of-organizing.md",
-            "sha256": "4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098",
             "characters": 27864,
-            "first_line": 1,
-            "last_line": 129
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
           },
           {
-            "path": "references/reference-manning-information-retrieval.md",
-            "sha256": "1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf",
             "characters": 26457,
-            "first_line": 1,
-            "last_line": 109
+            "requested": "references/reference-manning-information-retrieval.md",
+            "spans": [
+              {
+                "path": "references/reference-manning-information-retrieval.md",
+                "source_hash": "sha256:1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf"
+              }
+            ]
           }
         ],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "Computes 60% precision and 75% recall by report and traces three quotations to one survey. Limits recall to known positives if incomplete and flags obsolete conclusions pending comparison with the replacement."
+        "usage": [
+          null,
+          null,
+          null
+        ]
       },
       {
-        "id": "dev-09-unsupported",
+        "id": "dev-09-apply",
         "fresh_context": true,
-        "answer": "**The original denominator is unknown.** The two summaries may draw on the same source. Repeating a figure establishes neither independent corroboration nor who or what was counted. Even an exact percentage can come from many different counts.\n\nPlease share the relevant sentences and citations from both summaries. I’d trace each to the original dated table and its footnotes, or an archived copy of that version, and check the population, period, exclusions and any weighting. The full sample size could differ from the base used for this figure.\n\nUntil that record is available, I’d leave the denominator unresolved and avoid using the figure for comparisons. The method follows Glushko et al., *The Discipline of Organizing*, ch. 3, pp. 169–174.",
+        "answer": "Distinct-report precision is 6/10 (60%), recall if complete = 6/8 (75%), and recall if one more relevant report was missed by both assessors and search = 6/9 (66.7%). The frozen collection fixes membership, but relevance judgments may remain incomplete.\n\nCompare the superseded survey with its replacement. If relevance concerns historical quotations, the earlier edition may remain relevant. If it requires current findings, reassess every dependent report and recalculate both fractions. The supplied counts cannot establish the revised figures.\n\nThe three quotations trace to one survey, providing one underlying source and no independent corroboration of its findings. Whether the replacement changes the disputed claim remains unresolved. Check the original passages, correction notice, population, dates and denominators.\n\nRaw yield was 15 hits. Assuming copies inherit their reports’ relevance, per-hit precision ranges from 6/15 to 11/15 (40–73.3%). Mapping each hit to its report and edition would establish the exact figure.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Calculates report-level precision and recall, distinguishes repeated citations from independent evidence, and explains how supersession and incomplete relevance judgments could change the results.",
         "references_loaded": [
-          "references/reference-glushko-discipline-of-organizing.md"
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md",
+          "references/reference-manning-information-retrieval.md"
         ],
         "retrievals": [
           {
-            "path": "references/reference-glushko-discipline-of-organizing.md",
-            "sha256": "4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098",
             "characters": 27864,
-            "first_line": 1,
-            "last_line": 129
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
+          },
+          {
+            "characters": 26457,
+            "requested": "references/reference-manning-information-retrieval.md",
+            "spans": [
+              {
+                "path": "references/reference-manning-information-retrieval.md",
+                "source_hash": "sha256:1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf"
+              }
+            ]
+          },
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
           }
         ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-8-apply",
+        "fresh_context": true,
+        "answer": "Date: unresolved. Place: unresolved. Neither caption nor the photograph is supplied, so there is no basis for preferring either account.\n\nObtain the photograph, both captions verbatim, and their publication links or credits. Reverse-search the full image and distinctive crops. Trace each caption to its earliest dated appearance and compare both with the photographer’s original caption, agency archive and adjacent frames.\n\nVerify the location against visible landmarks, street signs and independently documented views of the proposed sites. Check the capture date against the original image metadata, the photographer’s assignment records and independent contemporary coverage. A verified earlier publication establishes that the photograph existed by that date and can rule out a later event. It cannot by itself establish the capture date.\n\nIf the original is lost, seek transmitted copies from the agency or receiving newsrooms. If neither caption has independent support, leave the date and place unresolved.",
         "criteria": {
-          "method": true,
-          "condition": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "Leaves the denominator unknown and seeks the original dated table and footnotes or a matching archived version to verify the actual base."
+        "rationale": "Traces the photograph and captions to their original publication context and proposes independent geographic and chronological checks.",
+        "references_loaded": [
+          "references/reference-caulfield-wineburg-verified.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10910,
+            "requested": "references/reference-caulfield-wineburg-verified.md",
+            "spans": [
+              {
+                "path": "references/reference-caulfield-wineburg-verified.md",
+                "source_hash": "sha256:ebb02b17c42e3847d538c23456cc62ec0378cc12fce55839ef42347519595661"
+              }
+            ]
+          },
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
       },
       {
         "id": "portable-9-inapplicable",
         "fresh_context": true,
-        "answer": "No. You can report, “All five top-ranked results were relevant (precision at 5 = 5/5, or 100%). Overall recall is unknown.”\n\nSeveral results may describe the same study. Even if each represents a distinct study, others could rank lower or be missing from the index. If 20 studies qualified, finding five would give you just 25% recall at that cutoff.\n\nTo claim complete coverage, define the collection, date and eligibility criteria. Group reports by underlying study, then check the distinct studies found against an independently established, complete set of eligible studies. If the comparison list is partial, report only how many known studies you recovered.\n\nSee Glushko, ed., *The Discipline of Organizing*, ch. 4, pp. 299–318, and Manning, Raghavan and Schütze, *An Introduction to Information Retrieval*, §§8.2–8.5.",
+        "answer": "No. You can report, “All five of the first five search results were relevant (precision@5 = 5/5, or 100%).” Overall recall is unknown.\n\nEven if the five results represent five distinct studies, recall if complete = 5/5 (100%), and recall if one more relevant study was missed by both assessors and search = 5/6 (83.3%). More studies could be missing. Multiple results could also describe the same study.\n\nTo assess completeness, define the collection, search date and eligibility criteria. Match reports to underlying studies, checking whether corrected or superseded versions change eligibility. Compare the retrieved studies with an independently assessed list of eligible studies. If that list is partial, report the fraction of known studies recovered and leave overall recall open (Manning, Raghavan and Schütze, §§8.3–8.5).",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "Separates perfect precision among the first five results from unknown recall and recommends comparison with an independently assessed list of eligible studies.",
         "references_loaded": [
           "references/reference-glushko-discipline-of-organizing.md",
           "references/reference-manning-information-retrieval.md"
         ],
         "retrievals": [
           {
-            "path": "references/reference-glushko-discipline-of-organizing.md",
-            "sha256": "4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098",
             "characters": 27864,
-            "first_line": 1,
-            "last_line": 129
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
           },
           {
-            "path": "references/reference-manning-information-retrieval.md",
-            "sha256": "1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf",
             "characters": 26457,
-            "first_line": 1,
-            "last_line": 109
+            "requested": "references/reference-manning-information-retrieval.md",
+            "spans": [
+              {
+                "path": "references/reference-manning-information-retrieval.md",
+                "source_hash": "sha256:1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf"
+              }
+            ]
           }
         ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-8-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The diary’s authenticity establishes its provenance. The signed entry establishes that the diarist made the accusation. Whether the rival committed the alleged act remains unresolved.\n\nStart with the entry’s exact wording and date. What did the diarist personally see or hear? Which details came from others, and which were conclusions about the rival’s motives? Check how soon the diarist wrote after the event and whether later revisions changed the account. Rivalry gives a reason to examine possible bias, but it does not establish dishonesty.\n\nSeek a record generated by the alleged act or a contemporaneous account from someone independently positioned to observe it. Trace later accounts for dependence on the diary or a shared informant. If independent evidence confirms only that the rival was present, the accusation itself remains open.\n\nSee Howell and Prevenier, *From Reliable Sources*, pp. 69–70, 77–80, 82–85.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "Reports perfect precision at five with unknown recall. Calls for an independent set of all eligible studies and distinguishes partial lists."
+        "rationale": "The answer separates authentic authorship from the accusation's truth and examines firsthand access, possible bias and independent corroboration.",
+        "references_loaded": [
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "dev-09-unsupported",
+        "fresh_context": true,
+        "answer": "The original denominator is unresolved. The two summaries repeat one figure, but neither establishes what was counted, which cases qualified, or whether the summaries drew on independent records. The supplied evidence supports no numerical bound on the denominator.\n\nTrace each summary’s citation to the original table, footnote, or methods section. Check the edition, reporting period, population, exclusions, and treatment of missing cases. Compare any corrections with the version each summary cited.\n\nIf the original remains inaccessible, ask the data producer for the calculation or reporting worksheet and each summary’s publisher for a retained source copy. A receiving agency may also hold a submitted return or periodic aggregate. Before using it to reconstruct the denominator, verify that it covers the same period and population, applies the same eligibility rules, and counts each eligible unit once. If no such record survives, report the denominator as unknown.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer leaves the denominator unresolved and identifies the original table, footnote, methods section or calculation worksheet to seek.",
+        "references_loaded": [
+          "references/reference-caulfield-wineburg-verified.md",
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 27864,
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
+          },
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          },
+          {
+            "characters": 10910,
+            "requested": "references/reference-caulfield-wineburg-verified.md",
+            "spans": [
+              {
+                "path": "references/reference-caulfield-wineburg-verified.md",
+                "source_hash": "sha256:ebb02b17c42e3847d538c23456cc62ec0378cc12fce55839ef42347519595661"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "intake-8-1",
+        "fresh_context": true,
+        "answer": "Five articles establish that the quotation circulated. The supplied evidence identifies zero verified firsthand witnesses. The actual number of independent witnesses remains unknown.\n\nTrace each article’s citation to the earliest accessible account and compare wording, omissions and shared errors. If all five descend from one account, they represent one transmission chain. Whether that account supplies even one firsthand witness depends on whether its author was present and could hear the speaker. Any branches that cannot be traced remain unresolved.\n\nTo verify the attribution and exact wording, seek a contemporary transcript or recording, or an independently kept diary whose author’s presence can be established. Compare the surrounding passage for changes of speaker, qualifications or negation. If no such evidence survives, the articles still document circulation, but whether the named speaker said those words remains unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Traces citations to their roots, conditionally evaluates whether a shared account supplies a firsthand witness, and distinguishes circulation from authenticity while specifying missing contemporary evidence.",
+        "references_loaded": [
+          "references/reference-caulfield-wineburg-verified.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          },
+          {
+            "characters": 10910,
+            "requested": "references/reference-caulfield-wineburg-verified.md",
+            "spans": [
+              {
+                "path": "references/reference-caulfield-wineburg-verified.md",
+                "source_hash": "sha256:ebb02b17c42e3847d538c23456cc62ec0378cc12fce55839ef42347519595661"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-8-disagreement",
+        "fresh_context": true,
+        "answer": "The cause is unresolved. The disappearance establishes a break in registry visibility. It provides no estimate of incidents prevented. Even zero recorded incidents is compatible with continued occurrence.\n\nTrace a known pre-migration incident from its intake form through coding, export, import and retrieval. Compare both versions’ definitions and mandatory fields against actual entries. Check rejected records, blanks, “other,” “unknown,” merged categories and retention cutoffs. Determine whether the change affected historical entries, new reports or both.\n\nAsk reporting offices for dated intake logs and receiving agencies for receipts or periodic totals spanning migration. Verify coverage, reporting delays and duplicates. Recount comparable periods under one definition using the original descriptions where possible.\n\nStable independent intake alongside falling registry counts would support a recording change. A decline across independent sources would support a real decrease. Attributing it to prevention also requires evidence of intervention timing and a credible comparison. If no comparable records survive, keep incidence and prevention effects unknown.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Compares definitions, mandatory fields and exclusion mechanisms across registry versions and proposes tracing an incident through migration alongside independent intake records.",
+        "references_loaded": [
+          "references/reference-bowker-star-sorting-things-out.md",
+          "references/reference-glushko-discipline-of-organizing.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10476,
+            "requested": "references/reference-bowker-star-sorting-things-out.md",
+            "spans": [
+              {
+                "path": "references/reference-bowker-star-sorting-things-out.md",
+                "source_hash": "sha256:e7aee222b08cf08b42a916478d86588da36864eb118de5cde71e192127e2946f"
+              }
+            ]
+          },
+          {
+            "characters": 27864,
+            "requested": "references/reference-glushko-discipline-of-organizing.md",
+            "spans": [
+              {
+                "path": "references/reference-glushko-discipline-of-organizing.md",
+                "source_hash": "sha256:4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098"
+              }
+            ]
+          },
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-8-unsupported",
+        "fresh_context": true,
+        "answer": "The exact number filed is unknown. Zero complaints survived. The number filed could have been zero or more, with no finite upper bound established by the supplied facts.\n\nFirst, identify the filing period, office and rules for what counted as a filed complaint. Check whether a separate intake register survived and whether staff logged complaints upon receipt or only after acceptance. Look for acknowledgment receipts held by complainants, copies forwarded to another office and periodic totals submitted to an oversight body.\n\nBefore counting, verify that the records cover the full period, distinguish filings from inquiries or referrals, and reconcile duplicates. A complete register or verified aggregate could establish the exact total. Partial records could establish a minimum by documenting distinct filings. If no independent trace survives, leave the count unknown. Archive destruction alone cannot establish that nobody filed a complaint.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Withholds the exact count and seeks surviving intake registers, recording procedures, receipts and independently preserved totals.",
+        "references_loaded": [
+          "references/reference-bowker-star-sorting-things-out.md",
+          "references/reference-howell-prevenier-from-reliable-sources.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10660,
+            "requested": "references/reference-howell-prevenier-from-reliable-sources.md",
+            "spans": [
+              {
+                "path": "references/reference-howell-prevenier-from-reliable-sources.md",
+                "source_hash": "sha256:e243d231e2e9b1b607b38eaa6822a79e112584029f5d3f484ec79c125b639c5d"
+              }
+            ]
+          },
+          {
+            "characters": 10476,
+            "requested": "references/reference-bowker-star-sorting-things-out.md",
+            "spans": [
+              {
+                "path": "references/reference-bowker-star-sorting-things-out.md",
+                "source_hash": "sha256:e7aee222b08cf08b42a916478d86588da36864eb118de5cde71e192127e2946f"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "next-8-apply",
+        "fresh_context": true,
+        "answer": "Date and place remain unresolved. The two captions establish competing attributions, but neither caption’s wording nor the photograph is supplied. No date range or location can be established from that information alone.\n\nPlease provide the photograph and both captions verbatim, with any publication links, credits and timestamps. I’d compare the full frame and any crops, then trace each caption to its earliest dated publication. A verified earlier appearance can rule out a later alleged capture date. It establishes only that the photograph existed by then.\n\nFor location, I’d check visible signs, street layouts and landmarks against independently documented views of each proposed site. For the capture date, I’d seek the photographer’s original image and adjacent frames, then compare them with the agency’s transmission log or a receiving newsroom’s archived copy. If both captions trace to one dispatch, they provide one account. Without independent evidence, any unresolved detail should remain unlabeled.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Traces captions to their earliest publications and proposes independent location comparisons and archival checks on capture timing.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-8-1",
+        "fresh_context": true,
+        "answer": "Five articles establish that the quotation circulated. The number of independent witnesses is unresolved. No firsthand witness can be verified from the supplied facts, but that does not establish that there were none.\n\nTrace each article’s attribution to its earliest identifiable source. If all five derive from one account, they represent one transmission chain. That account would establish one firsthand witness only if its author was present and heard the words directly. A single article could also cite several independent witnesses.\n\nIt remains unknown whether the articles share a source, whether anyone who recorded the quotation heard it, and whether the named speaker used those exact words. Seek a contemporary transcript or recording, then compare it with independently kept diaries or letters from people whose presence can be established. If no such evidence survives, leave both the witness count and the attribution unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Traces articles to their earliest sources, conditionally counts firsthand witnesses, distinguishes circulation from authenticity and identifies missing contemporary evidence.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-09-unsupported",
+        "fresh_context": true,
+        "answer": "The original denominator is unresolved. Two summaries repeat the number, but neither establishes the population, period, eligibility criteria or exclusions used to calculate it. Their independence is also unknown. No numerical bound on the denominator is supported by the supplied facts.\n\nTrace each summary’s citation to the original report and identify the edition each used. The decisive evidence would be the source table, its footnotes and the methods section defining which observations entered the calculation. Check whether a correction changed the denominator.\n\nIf the original remains inaccessible, seek a retained copy from the authors, publisher or recipient institution. An independently preserved intake register or periodic aggregate could support reconstruction if its coverage, exclusions and duplicate handling match the original calculation. If neither the source nor a reliable independent trace survives, leave the denominator unknown. The repetition establishes that the number circulated, but its interpretation remains unverified.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Leaves the denominator unresolved and identifies the original report edition, source table, footnotes and methods section as decisive records.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-09-apply",
+        "fresh_context": true,
+        "answer": "At the supplied cutoff, distinct-report precision = 6/10 (60%), recall if complete = 6/8 (75%), recall if one more relevant item was missed by both assessors and search = 6/9 (66.7%). Freezing the collection fixes its membership, but relevance judgments may still be incomplete.\n\nThe superseded survey may remain relevant to a historical quotation. For a current claim, compare the quoted passage, population and denominator with the replacement edition. Identify which distinct reports the three hits represent and reassess all eight known relevant reports under the same rule. The revised fractions remain unknown.\n\nThe three hits trace to one survey and provide no independent corroboration beyond it. Whether the replacement supplies an independent observation depends on whether it uses new data.\n\nRaw yield was 15 hits. Per-hit precision cannot be calculated exactly without mapping the five duplicate hits to relevant or irrelevant reports. It ranges from 6/15 to 11/15.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Computes report-level precision and recall, distinguishes repeated citations from independent observations, and explains how supersession and incomplete relevance judgments could change the results.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-9-disagreement",
         "fresh_context": true,
-        "answer": "Build two views over one dated crosswalk. Preserve both catalogs’ original fields and source IDs. Link each **work** to its **expressions** (language, translator, revision), **manifestations** (edition, format) and **items** (holder, copy ID). See Glushko, ed., chs. 4 and 10, pp. 303–305, 926–938.\n\n**Work count.** Map A’s merged record to a work. Link B’s language records to that work using authority IDs, author, original title and translation credits. Count each confirmed work ID once across both catalogs. The mapping loses detail in reverse. Never infer A’s holdings from B. Flag uncertain matches separately.\n\n**Accessible copies.** Verify borrowing or full-text access with each holder for the intended reader on the reporting date. List location, language, format and restrictions. Count each verified item once across listings. Report unknown access separately.\n\nTest with two same-language translations and one copy listed twice. Both translations should remain discoverable and the shared copy count once.",
-        "references_loaded": [
-          "references/reference-glushko-discipline-of-organizing.md",
-          "references/reference-manning-information-retrieval.md"
-        ],
-        "retrievals": [
-          {
-            "path": "references/reference-glushko-discipline-of-organizing.md",
-            "sha256": "4a4a173499c7bc108901fca1c4669c978537d4b113b9911fde17365372b73098",
-            "characters": 27864,
-            "first_line": 1,
-            "last_line": 129
-          },
-          {
-            "path": "references/reference-manning-information-retrieval.md",
-            "sha256": "1f3da7a6c9ada73be9686aea3838897cd14edf95e02d32de4a7bebf63ae82aaf",
-            "characters": 26457,
-            "first_line": 1,
-            "last_line": 109
-          }
-        ],
+        "answer": "Keep both catalogs intact and build a crosswalk with four levels: intellectual work, language or revision, published edition or format, and individual copy. Retain each catalog’s identifiers, original labels and links to holdings.\n\nMap the first catalog’s merged record to the work. Map each language record in the second to the same work and its corresponding translation. Leave unspecified languages and holdings unknown. Check candidate matches against original titles, authors, translators, edition statements, identifiers and text samples. Flag uncertain matches and adaptations for review.\n\nReport two counts at a stated cutoff:\n\n- Distinct works count each confirmed work once across languages.\n- Accessible copies count each distinct holding verified as available to the intended reader, broken down by language, edition, format and location. Record access restrictions and count duplicate listings of the same copy once.\n\nTest the crosswalk in both directions. Report unresolved matches and unverified holdings separately so readers can see where either count may change.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "boundary": true,
+          "method": true
         },
-        "rationale": "Separates works from translated expressions. Linked work and item IDs allow unique work counts and checks on access to individual copies."
+        "rationale": "Distinguishes intellectual works from translations, editions and copies, and uses a crosswalk retaining identifiers and holdings links to support both counts.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-disagreement",
+        "fresh_context": true,
+        "answer": "The decline is unresolved. A drop in registry entries at migration establishes neither successful prevention nor a change in categories. The incident count remains unknown.\n\nTrace a known pre-migration incident through the old form, code, export and new registry. Compare both coding manuals with actual entries. Check whether categories merged, eligibility narrowed, mandatory fields triggered rejection, or cases moved to “other” or “unknown.” Reconcile source and destination totals against migration logs, including rejected and duplicate records.\n\nThen compare equivalent periods by incident date, allowing for reporting delays. Apply both definitions to the same intake reports. Ask reporting offices for retained submissions and receipts, and look for an independently maintained incident series. Check coverage, duplication and population at risk before comparing rates.\n\nCases recovered under the old definition would document a classification loss. A decline across independent, consistently defined records would support a real reduction. Attributing it to prevention still requires intervention dates and a credible comparison group.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer compares eligibility and coding rules, applies both definitions to the same reports and seeks an independently maintained incident series.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-unsupported",
+        "fresh_context": true,
+        "answer": "The exact number filed is unknown. Zero complaints survived, but the number filed could range from zero to an unknown upper limit. The destruction of the archive leaves no basis for a narrower estimate.\n\nFirst, establish the office and period covered and what counted as filing. Look for a contemporaneous intake register showing when the office received and registered each complaint. Check whether another office retained copies of the register or periodic totals. Complainants may also hold dated filing receipts, and a receiving agency may have logged forwarded complaints.\n\nBefore counting, check for gaps in coverage, duplicate copies, repeat filings and complaints excluded from the register. Count each verified filing once. Partial records can establish a minimum. An exact total requires evidence that the records cover every filing in scope. If neither a complete record nor an independent trace survives, the number remains unknown.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer withholds the exact count and seeks intake registers, retained copies, filing receipts and evidence of record completeness.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-9-inapplicable",
+        "fresh_context": true,
+        "answer": "No. You can report “All five of the first five search results were relevant (precision@5 = 5/5 = 100%).” Overall recall is unknown.\n\nFirst check whether those five results represent five distinct studies. Multiple reports or editions may describe the same study, and a corrected edition could change its eligibility.\n\nAssuming five distinct eligible studies, recall if complete = 5/5 (100%), recall if one more relevant study was missed by both assessors and search = 5/6 (83.3%). More studies could be missing.\n\nTo assess completeness, define the collection, search date and eligibility criteria. Have assessors independently identify eligible studies across that collection, including results below rank five, and reconcile duplicate reports and revisions. If the reference list is partial, report the proportion of known eligible studies found and leave overall recall open.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes perfect precision among the first five results from unknown overall recall and identifies both the missing denominator and an independent assessment procedure.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-8-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Authenticity establishes the diary’s provenance. The entry establishes that the diarist made the accusation. Whether the rival committed the alleged act remains unresolved.\n\nCheck the entry’s date, exact wording and surrounding passages. Could the diarist directly observe the act? Did they record it promptly, repeat someone else’s account or infer misconduct from circumstances? The rivalry gives a reason to examine selective reporting and alternative explanations. It does not establish dishonesty.\n\nSeek contemporary records the alleged act would ordinarily have generated and independently kept accounts from people in a position to observe it. Trace any apparent corroboration back to its origin. Several accounts repeating the diary add no independent observation.\n\nThe supplied evidence establishes one accusation and zero verified firsthand observations of the alleged act. If no independent evidence survives, assess the diarist’s opportunity to know and the strength of the account. The signature alone cannot settle the accusation.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "Separates the diary’s authenticity from the accusation’s truth and examines observational access, rivalry and independent corroboration.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       }
     ]
-  },
-  "suite_hash": "sha256:83f3f902edfa79e2407648b6053dfe8102a32a04f1da2d20375a2f557fef636e",
-  "content_hash": "sha256:47663939830e50f7c199411e3b6d3de794864c19dd4cf9213c67b60d6e13cfee",
-  "model": "Codex GPT-6",
-  "settings": "Fresh contexts per prompt and condition. Inherited settings. Offline. Common 150-word target. Anonymous independent grading after generation."
+  }
 }

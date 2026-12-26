@@ -1,0 +1,55 @@
+{
+  "suite_sha256": "ef43f1319f4b511abd2196ea5a29748e93c7da3acf6a0297fd89aa2444059059",
+  "runtime": "sha256:e915814a5bc65fe2fd3668c0314bcd0dcd13a2156ca7aa7cb3d4e1dbb734a8ec",
+  "runs": {
+    "grade-68681cf9b35016ca511163c4": "sha256:384e1765bd852904d11577efaba6b50742299a66839a4ea1dc97208e73ddb480",
+    "grade-7d9b373a87ad6bc47b1c0174": "sha256:cc4415722336cbb5f57c9ae39b3c23a1d7c2940bb9215fb3742e5026e804c47f",
+    "grade-7fe3307083196c04c11e62c0": "sha256:a6d7a63b6ee83b96a3558d6aeef902c6754a1a0bc924b591d6ad0f773b9f0296",
+    "grade-d04521cac213f0f9a934df34": "sha256:d8cc3a285940d04dcf16530a6ff119cb0b9b3adddaabc42f6c4a682a8fa72336",
+    "grade-db6c2864a61b8cd8f8607b81": "sha256:40cc02c2080a020cf65812dc13c5485fe08c808f47787a1526f4a9f98f29ce2d",
+    "grade-fc66c26bbfa130b287c0e5b5": "sha256:a1887aa1c25bb66769ae7f856fc0e9db6c283bfab5808184409a769fcda999f8",
+    "predict-528169b86b4862ba36245c6b": "sha256:dfab9fe4b4e94fb10309b06d7480cee2bc9fb0e5bd2019c9370ec6cb6206a4be",
+    "predict-6d83a103edbd136599d23a7b": "sha256:2918335d7b0237d9e005bc7fa4b72660cf09e31a814703d669c0fc1043525b1b",
+    "predict-6fa9d9a152fe06b287957aab": "sha256:eb8cf239238d950277edb40e3daa6dda5bffd3fa770d6c0b2b72fb61f42b0cb4",
+    "predict-8d89eeceb26a60f9138fda2a": "sha256:8176b8048061dd9b3e46ca47df992ea4dc35119f83781cbf167e7bd0ec664362",
+    "predict-d5b9ee1d9201209196bc94ad": "sha256:0fd9d3b9502cb1cdbbe323c9fda7cd56e8eda806459eb65e6e363eb2b8a4fd68",
+    "predict-e931d06f74a104d23377f67e": "sha256:4e869524434ce79c83e6ecf1ffd609fb688590357e18900556fd2d0672dc9d67",
+    "review-1a26b3a06d569e9b979271e3": "sha256:13a3b175421c67cb2f78d2f53aff6ab1f0924d86c087e16766af3aa140f6064b"
+  },
+  "archive": "acceptance-evidence.json.gz",
+  "format": "A gzip-compressed UTF-8 JSON map from relative run paths to unmodified UTF-8 file contents. Extract to an empty folder to verify the prediction and grade manifests.",
+  "development": {
+    "prediction": "predict-8d89eeceb26a60f9138fda2a",
+    "grade": "review-1a26b3a06d569e9b979271e3",
+    "passed": true,
+    "points": {
+      "baseline": 16,
+      "core": 18,
+      "core_references": 18
+    },
+    "maximum": 18
+  },
+  "final": {
+    "prediction": "predict-d5b9ee1d9201209196bc94ad",
+    "grade": "grade-68681cf9b35016ca511163c4",
+    "passed": true,
+    "points": {
+      "baseline": 8,
+      "core": 8,
+      "core_references": 8
+    },
+    "maximum": 8
+  },
+  "earlier": {
+    "first-development-grade": "grade-fc66c26bbfa130b287c0e5b5",
+    "attempt2-pred": "predict-6fa9d9a152fe06b287957aab",
+    "first-final-pred": "predict-e931d06f74a104d23377f67e",
+    "first-development-pred": "predict-528169b86b4862ba36245c6b",
+    "attempt2-grade": "grade-db6c2864a61b8cd8f8607b81",
+    "first-judge-grade": "grade-d04521cac213f0f9a934df34",
+    "attempt1-pred": "predict-6d83a103edbd136599d23a7b",
+    "first-final-grade": "grade-7fe3307083196c04c11e62c0",
+    "attempt1-grade": "grade-7d9b373a87ad6bc47b1c0174"
+  },
+  "archive_sha256": "68226fdf1877763b03f901d81012d3f563bfe2bdd3140df42263222413a44720"
+}

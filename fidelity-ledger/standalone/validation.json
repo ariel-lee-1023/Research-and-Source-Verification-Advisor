@@ -1,0 +1,44 @@
+{
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "skill_root": ".",
+    "discovery_entry": ".agents/skills/research-and-source-verification-advisor",
+    "layout": "published-repo",
+    "license": {
+      "spdx_id": "MIT",
+      "standard_text": true,
+      "copyright_notices": [
+        "Copyright (c) 2026 Ariel Lee"
+      ]
+    },
+    "master_body_tokens": 2038,
+    "master_budget": 2750,
+    "master_capabilities": 4,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
+    "references": {
+      "reference-glushko-discipline-of-organizing.md": {
+        "tokens": 6966,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 12,
+        "budget": 8496
+      },
+      "reference-manning-information-retrieval.md": {
+        "tokens": 6614,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 21,
+        "budget": 10174
+      }
+    },
+    "books": 2
+  }
+}

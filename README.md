@@ -4,7 +4,7 @@ I start with the smallest statement that could change the conclusion. Which obse
 
 Suppose a catalog merges an amended guideline with the original. A search can now return fewer duplicates and still hide the rule a reader needed on a particular date. I would change the unit of counting before interpreting a better retrieval score.
 
-I can produce a claim audit, a search evaluation or a correction record. I keep inaccessible evidence visible and trace which recommendations would have to change if a source were withdrawn.
+I can produce a claim audit, a search evaluation or a correction record. I check who could have observed the event and whether the form had a place to record it. When the trail runs out, I identify the missing record and the decision it could change.
 
 **Identify the record before measuring retrieval or corroboration.**
 
@@ -77,6 +77,9 @@ This is a proposed inquiry. Bring the decision date, the records you can share a
 
 ## Use it for
 
+- Trace a widely repeated quotation to its earliest accessible witness.
+- Test the date and caption of a circulating image.
+- Investigate which cases a register could miss.
 - Verify quotations against a dated edition.
 - Audit duplicate search results and measure retrieval coverage.
 - Propagate a correction to the claims that actually depend on it.
@@ -102,6 +105,9 @@ Ask a question in the project or invoke `research-and-source-verification-adviso
 
 ## Example requests
 
+- “Where did this attribution first appear, and who was present?”
+- “This clip appeared last week. How can we establish when it was filmed?”
+- “The count fell after a change in coding. Which records would distinguish a real decline?”
 - “Are four stories about an enrollment rate independent? Trace their source and denominator.”
 - “Calculate precision and recall after reconciling duplicate records and translations.”
 - “A notice was amended after our report. Identify the claims affected at each date.”
@@ -109,22 +115,20 @@ Ask a question in the project or invoke `research-and-source-verification-adviso
 ## Repository layout
 
 ```mermaid
-flowchart LR
+flowchart TD
     accTitle: Repository and discovery
     accDescr: The alias resolves to the root. Only the skill and relevant references are loaded for analysis.
     alias0["Discovery link"] -.-> root["Repository root"]
     root --> core["SKILL.md<br/>2 methods"]
-    core -->|As needed| ref0["references/<br/>2 book files"]
-    root --> guide["AGENTS.md"]
-    root --> audit["fidelity-ledger/<br/>Sources and checks"]
-    root --> docs["README.md<br/>LICENSE and NOTICE.md"]
+    core -->|As needed| ref0["references/<br/>5 book files"]
+    root --> support["AGENTS.md<br/>fidelity-ledger/<br/>README.md<br/>LICENSE and NOTICE.md"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
     classDef desk fill:#e0efea,stroke:#397669,color:#143e37
     classDef staff fill:#ebeff7,stroke:#60779c,color:#1c3454
     class core,ref0 lead
     class root,alias0 desk
-    class guide,audit,docs staff
+    class support staff
 ```
 
 [Core skill](SKILL.md) · [Project instructions](AGENTS.md) · [Book selection](SKILL.md#loading-depth-host-agent-note) · [Maintenance records](fidelity-ledger/) · [Changelog](CHANGELOG.md)
@@ -136,32 +140,44 @@ Start with the question in the skill. Follow its loading table only when a sourc
 ```mermaid
 flowchart LR
     accTitle: Research & Source Verification sources
-    accDescr: Choose the appropriate book for the point in dispute. Each branch shows one responsibility.
-    core["Research & Source<br/>Verification"] --> k0["Retrieval measures"]
-    k0 --> s0["Manning et al. ·<br/>Retrieval"]
-    core["Research & Source<br/>Verification"] --> k1["Resource identity"]
-    k1 --> s1["Glushko · Organizing"]
+    accDescr: Choose the appropriate book for the point in dispute. Each row shows one responsibility.
+    k0["Retrieval<br/>measures"] --> s0["Manning et al.<br/>Retrieval"]
+    k1["Resource<br/>identity"] --> s1["Glushko<br/>Organizing"]
+    k2["Witnesses and<br/>copies"] --> s2["Howell & Prevenier<br/>From Reliable<br/>Sources"]
+    k3["Recording<br/>practices"] --> s3["Bowker & Star<br/>Sorting Things Out"]
+    k4["Lateral reading"] --> s4["Caulfield & Wineburg<br/>Verified"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
     classDef desk fill:#e0efea,stroke:#397669,color:#143e37
     classDef staff fill:#ebeff7,stroke:#60779c,color:#1c3454
-    class core lead
-    class k0,k1 desk
-    class s0,s1 staff
+    class k0,k1,k2,k3,k4 desk
+    class s0,s1,s2,s3,s4 staff
 ```
 
 | Author and book | Edition | Responsibility |
 | --- | --- | --- |
 | Christopher D. Manning, Prabhakar Raghavan and Hinrich Schütze · [*An Introduction to Information Retrieval*](references/reference-manning-information-retrieval.md) | Cambridge online draft of 1 April 2009 | Evaluate queries and rankings using consistent relevance judgments. |
 | Robert J. Glushko, editor · [*The Discipline of Organizing*](references/reference-glushko-discipline-of-organizing.md) | 4th Professional ed., 2016 preface and 2020 publication notice | Define resource boundaries, relationships, versions and the purposes of classification. |
+| Martha Howell and Walter Prevenier · [*From Reliable Sources: An Introduction to Historical Methods*](references/reference-howell-prevenier-from-reliable-sources.md) | Cornell University Press, 2001 | Separate authenticity, reliability, textual descent and independent corroboration. |
+| Geoffrey C. Bowker and Susan Leigh Star · [*Sorting Things Out: Classification and Its Consequences*](references/reference-bowker-star-sorting-things-out.md) | The MIT Press, first paperback edition 2000, ©1999 | Trace what could enter the form, survive recoding and remain visible. |
+| Mike Caulfield and Sam Wineburg · [*Verified: How to Think Straight, Get Duped Less, and Make Better Decisions about What to Believe Online*](references/reference-caulfield-wineburg-verified.md) | University of Chicago Press, 2023. Ebook ISBN 978-0-226-82984-5 | Choose where to investigate and recover the context that gives a claim its force. |
 
 Manning, Raghavan and Schütze define retrieval measures against relevance judgments. Glushko’s contributors show how resource identity changes with purpose. A catalog’s result count cannot supply the denominator for recall.
 
+Caulfield and Wineburg help identify promising coverage. Howell and Prevenier ask which observations actually support each other. Bowker and Star show how sources can agree because they inherited the same limits on what could be recorded.
+
 ## Coverage and validation
 
-The [reading record](fidelity-ledger/reading-report.json) covers 68,600 distinct lines of the supplied English Markdown editions, including source notes and front matter. The [coverage review](fidelity-ledger/coverage-audit.md) describes what was condensed, where editions were checked and what remains uncertain. Book references preserve their chapter or page locators. The [method notes](fidelity-ledger/method-origins.md) identify other analytical guides used to develop the procedures.
+The three [additional English editions](fidelity-ledger/intake-sources.json) received targeted reading across 1,209 distinct Markdown lines. The [new reading report](fidelity-ledger/intake-reading-report.json) separates rereads and costs. The [coverage audit](fidelity-ledger/coverage-audit.md) records original checks, exclusions and interpretations. Checks include the Watergate comparison, the Berlin mortality categories and the paired video images in Verified. These were selected comparisons with the originals.
 
-In four local assignments the minimal role scored 7/8, the skill alone 8/8 and the skill with access to the reference files 8/8. See the [case results and limitations](fidelity-ledger/evaluation.md). Each answer received one independent review. These scores describe the cases tested. A tie gives no evidence of added value.
+The earlier two-book [reading record](fidelity-ledger/reading-report.json) covers 68,600 distinct lines of the supplied English Markdown editions, including source notes and front matter. The [coverage review](fidelity-ledger/coverage-audit.md) describes what was condensed, where editions were checked and what remains uncertain. Book references preserve their chapter or page locators. The [method notes](fidelity-ledger/method-origins.md) identify other analytical guides used to develop the procedures.
+
+| Test set | Minimal role | Skill alone | With references |
+| --- | ---: | ---: | ---: |
+| Development | 16/18 | 18/18 | 18/18 |
+| Reserved | 8/8 | 8/8 | 8/8 |
+
+Each assignment has two criteria. The [case results and limitations](fidelity-ledger/evaluation.md) include the answers, files opened, prior scores and blind grading procedure. Each response received one review. A tie gives no evidence of added value. The small samples limit generalization.
 
 [Package validation](fidelity-ledger/validation.json) · [Instruction scans](fidelity-ledger/scan.json) · [Edition records](fidelity-ledger/source-manifest.json)
 

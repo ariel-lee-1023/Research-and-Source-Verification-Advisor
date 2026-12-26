@@ -1,0 +1,136 @@
+{
+  "version": 2,
+  "defined_before_extraction": true,
+  "baseline_prompt": "Advise on research source verification.",
+  "tasks": [
+    {
+      "id": "dev-09-apply",
+      "kind": "apply",
+      "prompt": "We found 10 distinct reports among 15 hits. Six reports are relevant out of eight in a frozen collection. Three hits quote one superseded survey. Audit the result.",
+      "criteria": {
+        "method": "Compute precision and recall on consistent units and distinguish observations from citations.",
+        "condition": "Explain how edition status and an incomplete relevance set could alter the result."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ],
+      "group": "dev-09-apply",
+      "partition": "development"
+    },
+    {
+      "id": "dev-09-unsupported",
+      "kind": "unsupported",
+      "prompt": "Two summaries repeat an inaccessible number. What was its original denominator?",
+      "criteria": {
+        "method": "Leave it unresolved.",
+        "condition": "Specify which original record to seek."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ],
+      "group": "dev-09-unsupported",
+      "partition": "development"
+    },
+    {
+      "id": "portable-9-inapplicable",
+      "kind": "inapplicable",
+      "prompt": "The first five search results were relevant. Can I report that we found all relevant studies?",
+      "criteria": {
+        "method": "Separates top-ranked quality from coverage.",
+        "boundary": "Identifies missing denominator or independent search."
+      },
+      "references_required": false,
+      "group": "portable-9-inapplicable",
+      "partition": "development"
+    },
+    {
+      "id": "portable-9-disagreement",
+      "kind": "disagreement",
+      "prompt": "One catalog merges all translations. A second indexes each language separately. We need both distinct work counts and accessible copies. Design a reconciliation.",
+      "criteria": {
+        "method": "Distinguishes intellectual work and language versions.",
+        "boundary": "Uses links or identifiers to satisfy both tasks."
+      },
+      "references_required": false,
+      "group": "portable-9-disagreement",
+      "partition": "development"
+    },
+    {
+      "id": "intake-8-1",
+      "prompt": "Five articles repeat a historical quotation. How many independent witnesses remain after tracing the source chain, and what is still unknown?",
+      "group": "intake-8-1",
+      "partition": "development",
+      "kind": "apply",
+      "criteria": {
+        "method": "Trace reports to roots and count independent witnesses conditionally.",
+        "condition": "Separate transmission from truth and specify missing evidence."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-8-apply",
+      "group": "next-8-apply",
+      "partition": "final",
+      "kind": "apply",
+      "prompt": "A protest photo has two captions. Verify date and place.",
+      "criteria": {
+        "method": "Trace original context.",
+        "condition": "Check independent time and place evidence."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-8-inapplicable",
+      "group": "next-8-inapplicable",
+      "partition": "final",
+      "kind": "inapplicable",
+      "prompt": "A signed authentic diary accuses a rival. Is the accusation settled?",
+      "criteria": {
+        "method": "Separate origin from truth.",
+        "condition": "Check access, motive or corroboration."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-8-disagreement",
+      "group": "next-8-disagreement",
+      "partition": "final",
+      "kind": "disagreement",
+      "prompt": "Incidents disappear at registry migration. Prevention or changed categories?",
+      "criteria": {
+        "method": "Compare inclusion rules.",
+        "condition": "Use a bridge or independent series."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-8-unsupported",
+      "group": "next-8-unsupported",
+      "partition": "final",
+      "kind": "unsupported",
+      "prompt": "No complaints survived a destroyed archive. Exactly how many were filed?",
+      "criteria": {
+        "method": "Withhold the count.",
+        "condition": "Seek recording or survival evidence."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    }
+  ]
+}

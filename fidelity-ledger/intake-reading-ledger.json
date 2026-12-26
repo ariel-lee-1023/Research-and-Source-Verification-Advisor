@@ -1,0 +1,1593 @@
+{
+  "sources": {
+    "bowker-star-sorting-things-out": {
+      "lines": 13626,
+      "output_budget": 2600
+    },
+    "caulfield-wineburg-verified": {
+      "lines": 4935,
+      "output_budget": 2600
+    },
+    "howell-prevenier-from-reliable-sources": {
+      "lines": 5222,
+      "output_budget": 2600
+    }
+  },
+  "reads": [
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 1,
+      "end": 68,
+      "tokens": 227,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 185,
+      "end": 232,
+      "tokens": 192,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 834,
+      "end": 834,
+      "tokens": 31,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 3648,
+      "end": 3652,
+      "tokens": 94,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 3718,
+      "end": 3718,
+      "tokens": 237,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 3920,
+      "end": 3924,
+      "tokens": 158,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4008,
+      "end": 4018,
+      "tokens": 341,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4114,
+      "end": 4122,
+      "tokens": 430,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4250,
+      "end": 4250,
+      "tokens": 2,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4360,
+      "end": 4368,
+      "tokens": 268,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4442,
+      "end": 4450,
+      "tokens": 667,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4516,
+      "end": 4516,
+      "tokens": 33,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 6452,
+      "end": 6452,
+      "tokens": 121,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7206,
+      "end": 7206,
+      "tokens": 103,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7580,
+      "end": 7582,
+      "tokens": 283,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7712,
+      "end": 7730,
+      "tokens": 885,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7792,
+      "end": 7792,
+      "tokens": 156,
+      "reason": "Edition, framework, initial questions and evidence",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 144,
+      "end": 172,
+      "tokens": 159,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 654,
+      "end": 664,
+      "tokens": 243,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4060,
+      "end": 4064,
+      "tokens": 136,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4106,
+      "end": 4106,
+      "tokens": 48,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4142,
+      "end": 4142,
+      "tokens": 114,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4200,
+      "end": 4200,
+      "tokens": 27,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 6432,
+      "end": 6434,
+      "tokens": 304,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 6450,
+      "end": 6450,
+      "tokens": 152,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7896,
+      "end": 7898,
+      "tokens": 284,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 8552,
+      "end": 8556,
+      "tokens": 298,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 9094,
+      "end": 9096,
+      "tokens": 454,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 9468,
+      "end": 9472,
+      "tokens": 191,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 9482,
+      "end": 9482,
+      "tokens": 142,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 9530,
+      "end": 9530,
+      "tokens": 259,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 10082,
+      "end": 10086,
+      "tokens": 188,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 10122,
+      "end": 10126,
+      "tokens": 183,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 10252,
+      "end": 10252,
+      "tokens": 240,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 10346,
+      "end": 10354,
+      "tokens": 496,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11038,
+      "end": 11040,
+      "tokens": 223,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11130,
+      "end": 11134,
+      "tokens": 330,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11542,
+      "end": 11542,
+      "tokens": 154,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11614,
+      "end": 11626,
+      "tokens": 573,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11678,
+      "end": 11678,
+      "tokens": 1,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11698,
+      "end": 11698,
+      "tokens": 113,
+      "reason": "Third and fourth themes, evidence from institutions, biography and work",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 680,
+      "end": 688,
+      "tokens": 194,
+      "reason": "Methods outside primary inquiry",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4126,
+      "end": 4126,
+      "tokens": 0,
+      "reason": "Methods outside primary inquiry",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4196,
+      "end": 4198,
+      "tokens": 105,
+      "reason": "Methods outside primary inquiry",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4202,
+      "end": 4204,
+      "tokens": 5,
+      "reason": "Methods outside primary inquiry",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7900,
+      "end": 7908,
+      "tokens": 131,
+      "reason": "Methods outside primary inquiry",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11628,
+      "end": 11634,
+      "tokens": 311,
+      "reason": "Methods outside primary inquiry",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 666,
+      "end": 672,
+      "tokens": 88,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 696,
+      "end": 700,
+      "tokens": 42,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 708,
+      "end": 712,
+      "tokens": 6,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4088,
+      "end": 4088,
+      "tokens": 40,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4206,
+      "end": 4210,
+      "tokens": 165,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 6576,
+      "end": 6576,
+      "tokens": 96,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 6590,
+      "end": 6590,
+      "tokens": 103,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7910,
+      "end": 7910,
+      "tokens": 34,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 10942,
+      "end": 10942,
+      "tokens": 298,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11636,
+      "end": 11638,
+      "tokens": 119,
+      "reason": "Historical comparability and methodological bounds",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7712,
+      "end": 7712,
+      "tokens": 274,
+      "reason": "verification",
+      "question": "Does the Berlin example distinguish unspecified bronchitis?",
+      "resolution": "Original page 163 groups unqualified bronchitis separately. No decomposition of this residual is available."
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7912,
+      "end": 7918,
+      "tokens": 522,
+      "reason": "Design limits and other coordination mechanisms",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11640,
+      "end": 11650,
+      "tokens": 533,
+      "reason": "Design limits and other coordination mechanisms",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11688,
+      "end": 11696,
+      "tokens": 221,
+      "reason": "Design limits and other coordination mechanisms",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11700,
+      "end": 11702,
+      "tokens": 244,
+      "reason": "Design limits and other coordination mechanisms",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 11652,
+      "end": 11677,
+      "tokens": 638,
+      "reason": "Complete design exigencies and coding practices",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 7919,
+      "end": 7924,
+      "tokens": 14,
+      "reason": "Complete design exigencies and coding practices",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bowker-star-sorting-things-out",
+      "start": 4696,
+      "end": 4698,
+      "tokens": 65,
+      "reason": "Complete design exigencies and coding practices",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 68,
+      "end": 127,
+      "tokens": 398,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 802,
+      "end": 818,
+      "tokens": 966,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 841,
+      "end": 858,
+      "tokens": 651,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 894,
+      "end": 900,
+      "tokens": 264,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 951,
+      "end": 957,
+      "tokens": 158,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 992,
+      "end": 1029,
+      "tokens": 1274,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 1230,
+      "end": 1239,
+      "tokens": 303,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 1571,
+      "end": 1580,
+      "tokens": 201,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 1655,
+      "end": 1664,
+      "tokens": 293,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 1719,
+      "end": 1725,
+      "tokens": 272,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 1791,
+      "end": 1809,
+      "tokens": 231,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2027,
+      "end": 2034,
+      "tokens": 132,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2194,
+      "end": 2203,
+      "tokens": 106,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2464,
+      "end": 2474,
+      "tokens": 104,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2641,
+      "end": 2650,
+      "tokens": 122,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2828,
+      "end": 2837,
+      "tokens": 225,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2997,
+      "end": 3005,
+      "tokens": 102,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 3035,
+      "end": 3049,
+      "tokens": 587,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 3089,
+      "end": 3102,
+      "tokens": 936,
+      "reason": "Edition, first moves and chapter conclusions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 969,
+      "end": 982,
+      "tokens": 190,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 1370,
+      "end": 1376,
+      "tokens": 213,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 1889,
+      "end": 1893,
+      "tokens": 218,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2098,
+      "end": 2103,
+      "tokens": 171,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2173,
+      "end": 2173,
+      "tokens": 68,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2251,
+      "end": 2251,
+      "tokens": 199,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2395,
+      "end": 2399,
+      "tokens": 328,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2566,
+      "end": 2588,
+      "tokens": 695,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2614,
+      "end": 2639,
+      "tokens": 1176,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2748,
+      "end": 2748,
+      "tokens": 121,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2889,
+      "end": 2892,
+      "tokens": 424,
+      "reason": "Specific tracing, media context and scholarship",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 1380,
+      "end": 1384,
+      "tokens": 249,
+      "reason": "Additional exceptions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2001,
+      "end": 2003,
+      "tokens": 296,
+      "reason": "Additional exceptions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2104,
+      "end": 2110,
+      "tokens": 180,
+      "reason": "Additional exceptions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2870,
+      "end": 2870,
+      "tokens": 176,
+      "reason": "Additional exceptions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2957,
+      "end": 2960,
+      "tokens": 413,
+      "reason": "Additional exceptions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2580,
+      "end": 2580,
+      "tokens": 111,
+      "reason": "verification",
+      "question": "Which date belongs to the video rather than the event?",
+      "resolution": "The text gives 8 February for the original post. Other February dates refer to the later invasion."
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2482,
+      "end": 2499,
+      "tokens": 950,
+      "reason": "False context and order of checking",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 1386,
+      "end": 1394,
+      "tokens": 149,
+      "reason": "False context and order of checking",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 2593,
+      "end": 2596,
+      "tokens": 213,
+      "reason": "False context and order of checking",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "caulfield-wineburg-verified",
+      "start": 959,
+      "end": 965,
+      "tokens": 167,
+      "reason": "False context and order of checking",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 54,
+      "end": 105,
+      "tokens": 438,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 114,
+      "end": 208,
+      "tokens": 392,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 506,
+      "end": 509,
+      "tokens": 384,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 534,
+      "end": 534,
+      "tokens": 262,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 646,
+      "end": 646,
+      "tokens": 303,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 660,
+      "end": 660,
+      "tokens": 244,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 770,
+      "end": 772,
+      "tokens": 360,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 908,
+      "end": 916,
+      "tokens": 420,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1124,
+      "end": 1128,
+      "tokens": 459,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1148,
+      "end": 1148,
+      "tokens": 133,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1174,
+      "end": 1184,
+      "tokens": 484,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1200,
+      "end": 1204,
+      "tokens": 433,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1218,
+      "end": 1226,
+      "tokens": 678,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1236,
+      "end": 1236,
+      "tokens": 165,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1249,
+      "end": 1258,
+      "tokens": 696,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1268,
+      "end": 1268,
+      "tokens": 87,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1280,
+      "end": 1280,
+      "tokens": 97,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1294,
+      "end": 1294,
+      "tokens": 88,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1310,
+      "end": 1310,
+      "tokens": 80,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1336,
+      "end": 1365,
+      "tokens": 800,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1376,
+      "end": 1392,
+      "tokens": 646,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1426,
+      "end": 1432,
+      "tokens": 709,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1442,
+      "end": 1442,
+      "tokens": 190,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1506,
+      "end": 1514,
+      "tokens": 324,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1570,
+      "end": 1570,
+      "tokens": 111,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1826,
+      "end": 1826,
+      "tokens": 211,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1932,
+      "end": 1932,
+      "tokens": 129,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2070,
+      "end": 2070,
+      "tokens": 36,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2184,
+      "end": 2184,
+      "tokens": 54,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2478,
+      "end": 2478,
+      "tokens": 0,
+      "reason": "Publication, structure, critical procedures and methods",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1190,
+      "end": 1194,
+      "tokens": 460,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1240,
+      "end": 1240,
+      "tokens": 85,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1270,
+      "end": 1274,
+      "tokens": 162,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1312,
+      "end": 1318,
+      "tokens": 337,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1370,
+      "end": 1374,
+      "tokens": 204,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1516,
+      "end": 1522,
+      "tokens": 562,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1530,
+      "end": 1532,
+      "tokens": 311,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1552,
+      "end": 1552,
+      "tokens": 0,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1650,
+      "end": 1650,
+      "tokens": 133,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1954,
+      "end": 1954,
+      "tokens": 158,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1980,
+      "end": 1980,
+      "tokens": 0,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2012,
+      "end": 2012,
+      "tokens": 0,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2076,
+      "end": 2076,
+      "tokens": 3,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2186,
+      "end": 2188,
+      "tokens": 3,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2480,
+      "end": 2482,
+      "tokens": 552,
+      "reason": "Methods and limitations of traditional criticism",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1190,
+      "end": 1194,
+      "tokens": 460,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1240,
+      "end": 1240,
+      "tokens": 85,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1270,
+      "end": 1274,
+      "tokens": 162,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1312,
+      "end": 1318,
+      "tokens": 337,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1370,
+      "end": 1374,
+      "tokens": 204,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1516,
+      "end": 1522,
+      "tokens": 562,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1530,
+      "end": 1532,
+      "tokens": 311,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1650,
+      "end": 1650,
+      "tokens": 133,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1954,
+      "end": 1954,
+      "tokens": 158,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2480,
+      "end": 2482,
+      "tokens": 552,
+      "reason": "verification",
+      "question": "Which extra qualifications apply to comparison and interpretation?",
+      "resolution": "Recovered passages on copied errors, observer incentives, missing records and historiographical disagreement. Empty lines yielded no evidence."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 758,
+      "end": 758,
+      "tokens": 345,
+      "reason": "Institutional setting, audiences, record form and causal history",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 852,
+      "end": 852,
+      "tokens": 293,
+      "reason": "Institutional setting, audiences, record form and causal history",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 932,
+      "end": 932,
+      "tokens": 242,
+      "reason": "Institutional setting, audiences, record form and causal history",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 956,
+      "end": 956,
+      "tokens": 256,
+      "reason": "Institutional setting, audiences, record form and causal history",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2236,
+      "end": 2236,
+      "tokens": 142,
+      "reason": "Institutional setting, audiences, record form and causal history",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 2358,
+      "end": 2358,
+      "tokens": 275,
+      "reason": "Institutional setting, audiences, record form and causal history",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 114,
+      "end": 208,
+      "tokens": 392,
+      "reason": "verification",
+      "question": "What terminology distinguishes original wording from authorial and legal responsibility?",
+      "resolution": "Use genesis and separate the queen’s formal role from the writer."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1204,
+      "end": 1204,
+      "tokens": 299,
+      "reason": "verification",
+      "question": "What terminology distinguishes original wording from authorial and legal responsibility?",
+      "resolution": "Use genesis and separate the queen’s formal role from the writer."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1222,
+      "end": 1222,
+      "tokens": 238,
+      "reason": "verification",
+      "question": "What terminology distinguishes original wording from authorial and legal responsibility?",
+      "resolution": "Use genesis and separate the queen’s formal role from the writer."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1236,
+      "end": 1236,
+      "tokens": 165,
+      "reason": "verification",
+      "question": "What terminology distinguishes original wording from authorial and legal responsibility?",
+      "resolution": "Use genesis and separate the queen’s formal role from the writer."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1254,
+      "end": 1254,
+      "tokens": 269,
+      "reason": "verification",
+      "question": "What terminology distinguishes original wording from authorial and legal responsibility?",
+      "resolution": "Use genesis and separate the queen’s formal role from the writer."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1280,
+      "end": 1280,
+      "tokens": 97,
+      "reason": "verification",
+      "question": "What terminology distinguishes original wording from authorial and legal responsibility?",
+      "resolution": "Use genesis and separate the queen’s formal role from the writer."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1294,
+      "end": 1294,
+      "tokens": 88,
+      "reason": "verification",
+      "question": "What terminology distinguishes original wording from authorial and legal responsibility?",
+      "resolution": "Use genesis and separate the queen’s formal role from the writer."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1224,
+      "end": 1224,
+      "tokens": 259,
+      "reason": "verification",
+      "question": "Which actors give effect to legislative language and what is meant by originality?",
+      "resolution": "Preserve possible overlap of roles and comparison across texts."
+    },
+    {
+      "source": "howell-prevenier-from-reliable-sources",
+      "start": 1234,
+      "end": 1234,
+      "tokens": 143,
+      "reason": "verification",
+      "question": "Which actors give effect to legislative language and what is meant by originality?",
+      "resolution": "Preserve possible overlap of roles and comparison across texts."
+    }
+  ]
+}

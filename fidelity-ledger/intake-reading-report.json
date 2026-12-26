@@ -1,0 +1,26 @@
+{
+  "bowker-star-sorting-things-out": {
+    "unique_lines": 434,
+    "repeated_lines": 1,
+    "input_tokens": 13788,
+    "unresolved": [],
+    "coverage_fraction": 0.031850873330397766,
+    "budget_alert": true
+  },
+  "caulfield-wineburg-verified": {
+    "unique_lines": 441,
+    "repeated_lines": 1,
+    "input_tokens": 14032,
+    "unresolved": [],
+    "coverage_fraction": 0.08936170212765958,
+    "budget_alert": true
+  },
+  "howell-prevenier-from-reliable-sources": {
+    "unique_lines": 334,
+    "repeated_lines": 140,
+    "input_tokens": 18850,
+    "unresolved": [],
+    "coverage_fraction": 0.06396016851780927,
+    "budget_alert": true
+  }
+}
